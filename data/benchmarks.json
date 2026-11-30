@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-16T09:24:07.499Z",
+  "generated_at": "2026-11-30T11:25:07.649Z",
   "source": "https://proof-stack-lake.vercel.app/benchmarks",
   "license": "CC BY 4.0",
   "method": "Counted from the published pricing pages of audited cases; products without a public price are excluded, never estimated.",
   "overall": {
-    "sample_size": 58,
-    "paid_sample_size": 42,
-    "free_tier_count": 47,
+    "sample_size": 60,
+    "paid_sample_size": 43,
+    "free_tier_count": 48,
     "first_paid_median": 20,
     "first_paid_min": 0.09,
     "first_paid_max": 149,
@@ -25,7 +25,7 @@
       },
       {
         "label": "API and integrations",
-        "count": 9
+        "count": 10
       },
       {
         "label": "Advanced analytics",
@@ -35,44 +35,11 @@
   },
   "categories": [
     {
-      "category": "AI Tools",
-      "benchmark": {
-        "sample_size": 11,
-        "paid_sample_size": 8,
-        "free_tier_count": 8,
-        "first_paid_median": 17.5,
-        "first_paid_min": 0.09,
-        "first_paid_max": 99,
-        "gate_tallies": [
-          {
-            "label": "Usage limits (items, runs, storage)",
-            "count": 7
-          },
-          {
-            "label": "API and integrations",
-            "count": 3
-          },
-          {
-            "label": "Automation and workflows",
-            "count": 2
-          },
-          {
-            "label": "Export and downloads",
-            "count": 2
-          },
-          {
-            "label": "Remove branding",
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
       "category": "SaaS",
       "benchmark": {
-        "sample_size": 12,
+        "sample_size": 13,
         "paid_sample_size": 8,
-        "free_tier_count": 11,
+        "free_tier_count": 12,
         "first_paid_median": 35,
         "first_paid_min": 4.99,
         "first_paid_max": 99,
@@ -95,6 +62,39 @@
           },
           {
             "label": "Custom domain",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "category": "AI Tools",
+      "benchmark": {
+        "sample_size": 12,
+        "paid_sample_size": 9,
+        "free_tier_count": 8,
+        "first_paid_median": 19,
+        "first_paid_min": 0.09,
+        "first_paid_max": 99,
+        "gate_tallies": [
+          {
+            "label": "Usage limits (items, runs, storage)",
+            "count": 7
+          },
+          {
+            "label": "API and integrations",
+            "count": 4
+          },
+          {
+            "label": "Automation and workflows",
+            "count": 2
+          },
+          {
+            "label": "Export and downloads",
+            "count": 2
+          },
+          {
+            "label": "Remove branding",
             "count": 1
           }
         ]

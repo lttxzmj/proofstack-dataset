@@ -1,7 +1,7 @@
 category,sample_size,paid_sample_size,first_paid_median_usd,first_paid_min_usd,first_paid_max_usd,free_tier_count
-ALL,58,42,20,0.09,149,47
-"AI Tools",11,8,17.5,0.09,99,8
-"SaaS",12,8,35,4.99,99,11
+ALL,60,43,20,0.09,149,48
+"SaaS",13,8,35,4.99,99,12
+"AI Tools",12,9,19,0.09,99,8
 "Developer Tools",5,4,25,6,49,4
 "Productivity",9,5,12,5.59,15,7
 "Creator Tools",8,6,31,6,149,8
