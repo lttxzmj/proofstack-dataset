@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-11-30T11:25:07.649Z",
+  "generated_at": "2026-12-07T11:18:44.579Z",
   "source": "https://proof-stack-lake.vercel.app/benchmarks",
   "license": "CC BY 4.0",
   "method": "Counted from the published pricing pages of audited cases; products without a public price are excluded, never estimated.",
   "overall": {
-    "sample_size": 60,
-    "paid_sample_size": 43,
-    "free_tier_count": 48,
+    "sample_size": 70,
+    "paid_sample_size": 53,
+    "free_tier_count": 54,
     "first_paid_median": 20,
     "first_paid_min": 0.09,
     "first_paid_max": 149,
     "gate_tallies": [
       {
         "label": "Team seats and permissions",
-        "count": 23
+        "count": 25
       },
       {
         "label": "Usage limits (items, runs, storage)",
-        "count": 21
+        "count": 23
       },
       {
         "label": "Automation and workflows",
-        "count": 12
+        "count": 13
       },
       {
         "label": "API and integrations",
-        "count": 10
+        "count": 12
       },
       {
         "label": "Advanced analytics",
@@ -35,12 +35,45 @@
   },
   "categories": [
     {
-      "category": "SaaS",
+      "category": "AI Tools",
       "benchmark": {
         "sample_size": 13,
-        "paid_sample_size": 8,
-        "free_tier_count": 12,
-        "first_paid_median": 35,
+        "paid_sample_size": 10,
+        "free_tier_count": 8,
+        "first_paid_median": 22,
+        "first_paid_min": 0.09,
+        "first_paid_max": 99,
+        "gate_tallies": [
+          {
+            "label": "Usage limits (items, runs, storage)",
+            "count": 8
+          },
+          {
+            "label": "API and integrations",
+            "count": 4
+          },
+          {
+            "label": "Automation and workflows",
+            "count": 2
+          },
+          {
+            "label": "Export and downloads",
+            "count": 2
+          },
+          {
+            "label": "Remove branding",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "category": "SaaS",
+      "benchmark": {
+        "sample_size": 14,
+        "paid_sample_size": 9,
+        "free_tier_count": 13,
+        "first_paid_median": 49,
         "first_paid_min": 4.99,
         "first_paid_max": 99,
         "gate_tallies": [
@@ -61,39 +94,6 @@
             "count": 2
           },
           {
-            "label": "Custom domain",
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "category": "AI Tools",
-      "benchmark": {
-        "sample_size": 12,
-        "paid_sample_size": 9,
-        "free_tier_count": 8,
-        "first_paid_median": 19,
-        "first_paid_min": 0.09,
-        "first_paid_max": 99,
-        "gate_tallies": [
-          {
-            "label": "Usage limits (items, runs, storage)",
-            "count": 7
-          },
-          {
-            "label": "API and integrations",
-            "count": 4
-          },
-          {
-            "label": "Automation and workflows",
-            "count": 2
-          },
-          {
-            "label": "Export and downloads",
-            "count": 2
-          },
-          {
             "label": "Remove branding",
             "count": 1
           }
@@ -103,20 +103,24 @@
     {
       "category": "Developer Tools",
       "benchmark": {
-        "sample_size": 5,
-        "paid_sample_size": 4,
-        "free_tier_count": 4,
-        "first_paid_median": 25,
-        "first_paid_min": 6,
+        "sample_size": 9,
+        "paid_sample_size": 8,
+        "free_tier_count": 7,
+        "first_paid_median": 22.5,
+        "first_paid_min": 5,
         "first_paid_max": 49,
         "gate_tallies": [
           {
             "label": "Team seats and permissions",
-            "count": 4
+            "count": 5
           },
           {
             "label": "Usage limits (items, runs, storage)",
             "count": 3
+          },
+          {
+            "label": "Custom domain",
+            "count": 2
           },
           {
             "label": "API and integrations",
@@ -132,9 +136,9 @@
     {
       "category": "Productivity",
       "benchmark": {
-        "sample_size": 9,
-        "paid_sample_size": 5,
-        "free_tier_count": 7,
+        "sample_size": 10,
+        "paid_sample_size": 6,
+        "free_tier_count": 8,
         "first_paid_median": 12,
         "first_paid_min": 5.59,
         "first_paid_max": 15,
@@ -148,16 +152,16 @@
             "count": 3
           },
           {
+            "label": "API and integrations",
+            "count": 2
+          },
+          {
             "label": "Advanced analytics",
             "count": 2
           },
           {
-            "label": "SSO and compliance",
+            "label": "Automation and workflows",
             "count": 2
-          },
-          {
-            "label": "API and integrations",
-            "count": 1
           }
         ]
       }
@@ -165,10 +169,10 @@
     {
       "category": "Creator Tools",
       "benchmark": {
-        "sample_size": 8,
-        "paid_sample_size": 6,
+        "sample_size": 9,
+        "paid_sample_size": 7,
         "free_tier_count": 8,
-        "first_paid_median": 31,
+        "first_paid_median": 29,
         "first_paid_min": 6,
         "first_paid_max": 149,
         "gate_tallies": [
@@ -178,7 +182,11 @@
           },
           {
             "label": "Usage limits (items, runs, storage)",
-            "count": 2
+            "count": 3
+          },
+          {
+            "label": "Export and downloads",
+            "count": 3
           },
           {
             "label": "Team seats and permissions",
@@ -187,10 +195,6 @@
           {
             "label": "Advanced analytics",
             "count": 2
-          },
-          {
-            "label": "Export and downloads",
-            "count": 2
           }
         ]
       }
@@ -198,16 +202,16 @@
     {
       "category": "Micro SaaS",
       "benchmark": {
-        "sample_size": 4,
-        "paid_sample_size": 4,
-        "free_tier_count": 3,
-        "first_paid_median": 20,
+        "sample_size": 6,
+        "paid_sample_size": 6,
+        "free_tier_count": 4,
+        "first_paid_median": 27,
         "first_paid_min": 9,
-        "first_paid_max": 29,
+        "first_paid_max": 49,
         "gate_tallies": [
           {
             "label": "Team seats and permissions",
-            "count": 4
+            "count": 5
           },
           {
             "label": "Remove branding",
@@ -218,11 +222,11 @@
             "count": 2
           },
           {
-            "label": "Usage limits (items, runs, storage)",
-            "count": 1
+            "label": "API and integrations",
+            "count": 2
           },
           {
-            "label": "API and integrations",
+            "label": "Usage limits (items, runs, storage)",
             "count": 1
           }
         ]
