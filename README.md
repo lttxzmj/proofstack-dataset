@@ -1,6 +1,6 @@
 # ProofStack Open Dataset
 
-Evidence-linked indie product business cases and pricing benchmarks, released as open data by [ProofStack](https://proof-stack-lake.vercel.app).
+Evidence-linked indie product business cases and pricing benchmarks, released as open data by [ProofStack](https://proofstack.leisuremaking.org).
 
 ## What's inside
 
@@ -23,14 +23,14 @@ These records are research summaries, not financial audits. A case being publish
 
 ## Freshness
 
-Regenerated from the live library. The `generated_at` field in each file states the export time; the live versions are always at [/api/cases](https://proof-stack-lake.vercel.app/api/cases) and [/benchmarks](https://proof-stack-lake.vercel.app/benchmarks).
+Regenerated from the live library. The `generated_at` field in each file states the export time; the live versions are always at [/api/cases](https://proofstack.leisuremaking.org/api/cases) and [/benchmarks](https://proofstack.leisuremaking.org/benchmarks).
 
 ## Query it live via MCP
 
-AI assistants can query this data directly (with citations) via the official MCP Registry entry `app.vercel.proof-stack-lake/proofstack`, or the endpoint:
+AI assistants can query this data directly (with citations) via the official MCP Registry entry `org.leisuremaking.proofstack/proofstack`, or the endpoint:
 
 ```
-https://proof-stack-lake.vercel.app/mcp
+https://proofstack.leisuremaking.org/mcp
 ```
 
 Also listed on: [TensorBlock MCP Index](https://tensorblock.co/mcp/servers/proof-stack-lake-vercel-app-mcp-b24b957a) (install configs + shareable badge).
@@ -39,12 +39,12 @@ Docs: [proofstack-mcp](https://github.com/lttxzmj/proofstack-mcp)
 
 ## Related free tool
 
-[AI-visibility check](https://proof-stack-lake.vercel.app/ai-check) — test whether AI crawlers can actually read your site; results get a shareable scorecard and README badge.
+[AI-visibility check](https://proofstack.leisuremaking.org/ai-check) — test whether AI crawlers can actually read your site; results get a shareable scorecard and README badge.
 
 ## License
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may share and adapt this data for any purpose, including commercially, **with attribution**: credit "ProofStack" and link to https://proof-stack-lake.vercel.app.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may share and adapt this data for any purpose, including commercially, **with attribution**: credit "ProofStack" and link to https://proofstack.leisuremaking.org.
 
 Citation example:
 
-> Pricing data: ProofStack (https://proof-stack-lake.vercel.app), CC BY 4.0.
+> Pricing data: ProofStack (https://proofstack.leisuremaking.org), CC BY 4.0.

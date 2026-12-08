@@ -4,7 +4,7 @@
 
 import { writeFileSync, mkdirSync } from "node:fs";
 
-const SITE = "https://proof-stack-lake.vercel.app";
+const SITE = "https://proofstack.leisuremaking.org";
 
 const GATE_PATTERNS = [
   { id: "branding", en: "Remove branding", words: /水印|品牌标识|branding|watermark|made with|badge/i },
