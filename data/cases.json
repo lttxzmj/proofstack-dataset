@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T03:40:59.235Z",
+  "generated_at": "2026-12-14T17:10:42.954Z",
   "source": "https://proofstack.leisuremaking.org/cases",
   "license": "CC BY 4.0",
-  "count": 70,
+  "count": 75,
   "cases": [
     {
       "id": "ai-resume-optimization-tool-for-specific-job-positions",
@@ -1928,8 +1928,9 @@
         {
           "id": "src-cand_06b1a2b17a20dbef-2",
           "url": "https://basecamp.com/pricing",
+          "notes": "Re-checked 2026-12-08: tier structure replaced (see observation log).",
           "title": "Basecamp Pricing & Plans Page",
-          "collected_at": "2026-08-06T00:00:00.000Z",
+          "collected_at": "2026-12-08T00:00:00.000Z",
           "evidence_level": "C"
         }
       ],
@@ -1939,11 +1940,20 @@
       "created_at": "2026-08-06T07:32:15.745Z",
       "summary_en": "Basecamp is a simple and reliable project management tool offering a free plan (1 project, 20 users, 1GB storage) and paid plans (Pro per-user, Pro Unlimited flat rate). Its business model is subscription-based, emphasizing ease of use and reliability, attracting customers through word-of-mouth and free trials.",
       "summary_zh": "Basecamp 是一款简单可靠的项目管理工具，提供免费计划（1个项目，20用户，1GB存储）和付费计划（Pro 按用户收费，Pro Unlimited 固定价格）。其商业模式为订阅制，强调易用性和可靠性，并通过口碑和免费试用吸引客户。",
-      "updated_at": "2026-10-14T05:43:55.950Z",
+      "updated_at": "2026-12-08T00:00:00.000Z",
       "launch_year": 0,
+      "publication": {
+        "key": "baa9172166beae20f303fceb1128654a9db3163dd5c557666031e0bd0b76abcb",
+        "publish_at": "2026-12-08T05:28:24.244Z",
+        "approved_at": "2026-12-08T05:28:24.244Z",
+        "content_hash": "d0dce7ef0272e9293b509f3450c6b3746948a05bd0de85ad2b5f83ccf6266305"
+      },
+      "reviewed_at": "2026-12-08T05:28:24.244Z",
+      "reviewed_by": "session-review-2026-12-08",
       "website_url": "https://basecamp.com/",
       "founder_name": "",
       "founder_type": "small team",
+      "last_updated": "2026-12-08T00:00:00.000Z",
       "product_name": "Basecamp",
       "product_type": "SaaS",
       "revenue_model": {
@@ -1955,35 +1965,51 @@
             "name": "Free",
             "price": "$0",
             "features": [
-              "1 project",
-              "20 users",
-              "1 GB storage"
+              "One free project",
+              "Upgrade anytime for more projects"
+            ],
+            "interval": "month"
+          },
+          {
+            "name": "Freelancer",
+            "price": "$29",
+            "features": [
+              "3 projects",
+              "10 GB storage",
+              "Up to 5 users",
+              "No templates or time tracking"
             ],
             "interval": "month"
           },
           {
             "name": "Pro",
-            "price": "$15",
+            "price": "$79",
             "features": [
-              "Unlimited projects",
-              "500 GB storage",
-              "Pay-per-user",
-              "Optional upgrades sold separately",
-              "Self-guided onboarding",
-              "24/7/365 customer support"
+              "8 projects",
+              "25 GB storage",
+              "Up to 10 users",
+              "Templates included"
+            ],
+            "interval": "month"
+          },
+          {
+            "name": "Pro Plus",
+            "price": "$99",
+            "features": [
+              "12 projects",
+              "100 GB storage",
+              "Up to 15 users",
+              "Time tracking included"
             ],
             "interval": "month"
           },
           {
             "name": "Pro Unlimited",
-            "price": "$299",
+            "price": "$199",
             "features": [
-              "Unlimited users",
+              "Billed annually",
               "Unlimited projects",
-              "5 TB storage",
-              "Fixed price",
-              "Includes Admin Pro Pack",
-              "Includes Timesheet"
+              "1 TB storage"
             ],
             "interval": "month"
           }
@@ -1999,6 +2025,7 @@
         ],
         "gross_margin_estimate": ""
       },
+      "reviewed_hash": "d0dce7ef0272e9293b509f3450c6b3746948a05bd0de85ad2b5f83ccf6266305",
       "evidence_level": "C",
       "search_profile": {
         "llms_txt": false,
@@ -2039,21 +2066,23 @@
       "display_locales": {
         "en": {},
         "zh": {
-          "revenue_model.pricing_tiers.0.features.0": "1 个项目",
-          "revenue_model.pricing_tiers.0.features.1": "20 名用户",
-          "revenue_model.pricing_tiers.0.features.2": "1 GB 存储空间",
-          "revenue_model.pricing_tiers.1.features.0": "不限项目数量",
-          "revenue_model.pricing_tiers.1.features.1": "500 GB 存储空间",
-          "revenue_model.pricing_tiers.1.features.2": "按用户收费",
-          "revenue_model.pricing_tiers.1.features.3": "可选升级功能单独售卖",
-          "revenue_model.pricing_tiers.1.features.4": "自助上手引导",
-          "revenue_model.pricing_tiers.1.features.5": "全年全天候客户支持",
-          "revenue_model.pricing_tiers.2.features.0": "不限用户数量",
-          "revenue_model.pricing_tiers.2.features.1": "不限项目数量",
-          "revenue_model.pricing_tiers.2.features.2": "5 TB 存储空间",
-          "revenue_model.pricing_tiers.2.features.3": "固定价格",
-          "revenue_model.pricing_tiers.2.features.4": "包含 Admin Pro Pack 管理扩展包",
-          "revenue_model.pricing_tiers.2.features.5": "包含工时表功能",
+          "revenue_model.pricing_tiers.0.features.0": "一个免费项目",
+          "revenue_model.pricing_tiers.0.features.1": "随时升级获得更多项目",
+          "revenue_model.pricing_tiers.1.features.0": "3 个项目",
+          "revenue_model.pricing_tiers.1.features.1": "10 GB 存储",
+          "revenue_model.pricing_tiers.1.features.2": "最多 5 名成员",
+          "revenue_model.pricing_tiers.1.features.3": "不含模板与工时统计",
+          "revenue_model.pricing_tiers.2.features.0": "8 个项目",
+          "revenue_model.pricing_tiers.2.features.1": "25 GB 存储",
+          "revenue_model.pricing_tiers.2.features.2": "最多 10 名成员",
+          "revenue_model.pricing_tiers.2.features.3": "含模板",
+          "revenue_model.pricing_tiers.3.features.0": "12 个项目",
+          "revenue_model.pricing_tiers.3.features.1": "100 GB 存储",
+          "revenue_model.pricing_tiers.3.features.2": "最多 15 名成员",
+          "revenue_model.pricing_tiers.3.features.3": "含工时统计",
+          "revenue_model.pricing_tiers.4.features.0": "按年计费",
+          "revenue_model.pricing_tiers.4.features.1": "不限项目数",
+          "revenue_model.pricing_tiers.4.features.2": "1 TB 存储",
           "sources.src-cand_06b1a2b17a20dbef-1.title": "Basecamp 官方落地页",
           "sources.src-cand_06b1a2b17a20dbef-2.title": "Basecamp 定价与套餐页面"
         }
@@ -2200,6 +2229,7 @@
         ],
         "observed_at": "2026-11-02T05:43:11.981Z"
       },
+      "last_checked_at": "2026-12-08T00:00:00.000Z",
       "market_analysis": {
         "market_risk": "项目管理市场竞争激烈，存在许多功能更丰富或更便宜的替代品。",
         "alternatives": [],
@@ -2217,6 +2247,15 @@
         "localization_opportunity": "",
         "localization_opportunity_en": ""
       },
+      "observation_log": [
+        {
+          "en": "Pricing page restructure observed first-hand: the former Free / Pro $15-per-user / flat $299 Pro Unlimited layout is gone, replaced by one free project plus Freelancer $29, Pro $79, Pro Plus $99, and Pro Unlimited $199 (billed annually) packages layered by projects, storage, and user caps, with a 30-day trial. The axis moved from per-user to fixed bundles.",
+          "zh": "定价页改版实测：原「Free / Pro $15 每人每月 / Pro Unlimited $299 固定价」结构已撤下，现为一个免费项目 + Freelancer $29、Pro $79、Pro Plus $99、Pro Unlimited $199（年付）月费套餐，按项目数、存储与成员数分层，30 天免费试用。计价轴从「按人」改为「按套餐包量」。",
+          "date": "2026-12-08",
+          "kind": "observed",
+          "source_url": "https://basecamp.com/pricing"
+        }
+      ],
       "product_breakdown": {
         "core_job": "帮助团队在一个地方组织项目、沟通协作、跟踪任务和截止日期，提高工作效率和透明度。",
         "data_moat": "积累的项目数据、文件和历史记录，以及团队成员的参与度，形成数据壁垒。",
@@ -3232,7 +3271,7 @@
       "created_at": "2026-07-07T12:00:00.000Z",
       "summary_en": "Buffer provides social media scheduling and management. Its public dashboard displayed about $28.5M ARR and $2.4M MRR when observed on November 16, 2026; the same dashboard read $27.3M ARR on October 19, 2026. These are observation-date snapshots, not an audit or proof that transparency alone caused growth. Test the relevance of disclosure, distribution and user tasks separately.",
       "summary_zh": "Buffer 提供社交媒体内容排期与管理。官方公开看板在 2026 年 11 月 16 日读取时显示约 2850 万美元 ARR、月经常性收入约 240 万美元；同一看板 2026 年 10 月 19 日读数为 2730 万美元 ARR。这些是观测日快照，不是审计结果，也不证明透明运营单独造成增长。借鉴时应把公开信息、内容分发和用户实际任务分别验证。",
-      "updated_at": "2026-12-06T18:12:27.212Z",
+      "updated_at": "2026-12-14T01:19:38.860Z",
       "launch_year": 2010,
       "website_url": "https://www.buffer.com",
       "founder_name": "Joel Gascoigne",
@@ -3569,6 +3608,13 @@
           "en": "Automated re-read of the official public dashboard: $29.2M ARR, $2.4M MRR, 397,023 monthly active users (headline figures are rounded on the dashboard).",
           "zh": "官方公开看板自动重读：$29.2M ARR、$2.4M MRR、月活跃用户 397,023（看板头部为约数口径）。",
           "date": "2026-12-06",
+          "kind": "observed",
+          "source_url": "https://buffer.com/open"
+        },
+        {
+          "en": "Automated re-read of the official public dashboard: $29.7M ARR, $2.5M MRR, 420,305 monthly active users (headline figures are rounded on the dashboard).",
+          "zh": "官方公开看板自动重读：$29.7M ARR、$2.5M MRR、月活跃用户 420,305（看板头部为约数口径）。",
+          "date": "2026-12-14",
           "kind": "observed",
           "source_url": "https://buffer.com/open"
         }
@@ -4477,6 +4523,267 @@
       "replication_difficulty": "High"
     },
     {
+      "id": "canny",
+      "slug": "canny",
+      "market": "Global",
+      "status": "published",
+      "sources": [
+        {
+          "id": "canny-pricing",
+          "url": "https://canny.io/pricing",
+          "notes": "Read first-hand 2026-12-07: Free $0 (25 tracked users, entry AI feedback capture), Pro $79/month billed yearly, Business custom (5,000+ tracked users, tying feedback to opportunity revenue, advanced privacy); axis is tracked users, not seats.",
+          "title": "Canny official pricing page",
+          "source_type": "official",
+          "collected_at": "2026-12-07T00:00:00.000Z",
+          "evidence_level": "B"
+        },
+        {
+          "id": "canny-home",
+          "url": "https://canny.io/",
+          "notes": "Feedback boards, voting, roadmap and changelog loop. Current revenue is not disclosed on reviewed pages, so no figure is claimed.",
+          "title": "Canny official product page",
+          "source_type": "official",
+          "collected_at": "2026-12-07T00:00:00.000Z",
+          "evidence_level": "B"
+        }
+      ],
+      "category": "SaaS",
+      "logo_url": "https://canny.io/favicon.ico",
+      "team_size": 0,
+      "created_at": "2026-12-07T00:00:00.000Z",
+      "summary_en": "Canny, launched in 2017 by Sarah Hum and Andrew Rasmussen, collects user suggestions on public or private feedback boards, aggregates demand through voting, and closes the loop with roadmaps and changelogs. The pricing page shows three layers: Free at $0 (25 tracked users, with entry AI feedback capture), Pro at $79/month billed yearly, and custom Business (5,000+ tracked users, tying feedback to opportunity revenue, advanced privacy). The axis is tracked feedback users, not team seats. The founders are known for running a small team and building in public; current revenue is not disclosed on the pricing page.",
+      "summary_zh": "Canny 由 Sarah Hum 与 Andrew Rasmussen 于 2017 年推出：公开或私有的反馈板收集用户建议，投票聚合需求，连通路线图与更新日志闭环。定价页公开三层：Free $0（25 个被追踪用户，含 AI 反馈收集入门能力）、Pro $79/月（年付口径）、Business 定制（5,000 以上被追踪用户、把反馈关联商机收入、高级隐私）。计价维度是「被追踪的反馈用户数」而非团队坐席。两位创始人长期以小团队运营并以公开记录经营过程著称；当前营收未在定价页披露。",
+      "updated_at": "2026-12-07T00:00:00.000Z",
+      "launch_year": 2017,
+      "publication": {
+        "key": "facf1d95eeb5754585e106e46c78d3450161d087f30f02fc76ef772998a8556d",
+        "publish_at": "2026-12-10T09:00:00.000Z",
+        "approved_at": "2026-12-07T07:12:50.924Z",
+        "content_hash": "963643bae2cea84aa01b3d878505a6f9901ee573d9d2f4cdc9e6d9ba70bea8d1"
+      },
+      "reviewed_at": "2026-12-07T07:12:50.924Z",
+      "reviewed_by": "session-review-2026-12-07",
+      "website_url": "https://canny.io/",
+      "founder_name": "Sarah Hum, Andrew Rasmussen",
+      "founder_type": "small team",
+      "last_updated": "2026-12-07T00:00:00.000Z",
+      "product_name": "Canny",
+      "product_type": "Customer feedback management",
+      "revenue_model": {
+        "free_plan": true,
+        "paid_trigger": "免费档 25 个被追踪用户只够验证流程；产品一旦有真实用户群，反馈提交者数量自然越线——付费由客户自己产品的活跃度触发，而不是销售推动。",
+        "revenue_type": "unknown",
+        "pricing_tiers": [
+          {
+            "name": "Free",
+            "price": "$0",
+            "features": [
+              "25 tracked users",
+              "Entry AI feedback capture",
+              "For teams getting started"
+            ],
+            "interval": "month"
+          },
+          {
+            "name": "Pro",
+            "price": "$79",
+            "features": [
+              "Billed yearly at $79/month",
+              "Higher tracked-user volume",
+              "Full feedback management"
+            ],
+            "interval": "month"
+          },
+          {
+            "name": "Business",
+            "price": "Contact sales",
+            "features": [
+              "5,000+ tracked users",
+              "Tie feedback to opportunity revenue",
+              "Advanced privacy and enterprise features"
+            ],
+            "interval": "custom"
+          }
+        ],
+        "revenue_range": "Not publicly disclosed",
+        "renewal_reason": "反馈板是对用户的公开承诺：投票历史、路线图与更新日志构成连续叙事，停订等于当众撤掉意见箱。",
+        "revenue_amount": 0,
+        "paid_trigger_en": "Twenty-five tracked users only validate the workflow; once a product has a real user base, the count of feedback submitters crosses the line on its own, so payment is triggered by the customer's own product activity rather than sales pressure.",
+        "renewal_reason_en": "A feedback board is a public promise to users: voting history, the roadmap, and the changelog form a continuous narrative, and cancelling means removing the suggestion box in front of everyone.",
+        "monetization_model": [
+          "Subscription",
+          "Tracked-user tiers",
+          "Annual plans"
+        ],
+        "gross_margin_estimate": "Not disclosed"
+      },
+      "reviewed_hash": "963643bae2cea84aa01b3d878505a6f9901ee573d9d2f4cdc9e6d9ba70bea8d1",
+      "evidence_level": "C",
+      "display_locales": {
+        "en": {
+          "sources.canny-home.title": "Canny official product page",
+          "sources.canny-pricing.title": "Canny official pricing page",
+          "market_analysis.demand_signals.0": "The pricing page lists a free tier, Pro at $79/month, and custom enterprise",
+          "market_analysis.demand_signals.1": "The pricing axis is tracked feedback users, not seats",
+          "market_analysis.demand_signals.2": "The enterprise tier is positioned as tying feedback to opportunity revenue",
+          "acquisition_operations.primary_channel": "Product-led growth and self-distribution through public feedback boards"
+        },
+        "zh": {
+          "sources.canny-home.title": "Canny 官网产品页",
+          "sources.canny-pricing.title": "Canny 官方定价页",
+          "market_analysis.demand_signals.0": "定价页公开免费档与 $79/月 Pro 档加企业定制",
+          "market_analysis.demand_signals.1": "计价维度是被追踪反馈用户数而非坐席数",
+          "market_analysis.demand_signals.2": "企业档定位为「把反馈与商机收入挂钩」",
+          "revenue_model.monetization_model.1": "按被追踪用户数分档",
+          "acquisition_operations.primary_channel": "产品驱动增长与公开反馈板的自传播",
+          "revenue_model.pricing_tiers.0.features.0": "25 个被追踪用户",
+          "revenue_model.pricing_tiers.0.features.1": "AI 反馈收集入门功能",
+          "revenue_model.pricing_tiers.0.features.2": "适合起步团队",
+          "revenue_model.pricing_tiers.1.features.0": "按年计费折合每月 $79",
+          "revenue_model.pricing_tiers.1.features.1": "更高被追踪用户额度",
+          "revenue_model.pricing_tiers.1.features.2": "完整反馈管理功能",
+          "revenue_model.pricing_tiers.2.features.0": "5,000 以上被追踪用户",
+          "revenue_model.pricing_tiers.2.features.1": "把反馈与商机收入挂钩",
+          "revenue_model.pricing_tiers.2.features.2": "高级隐私与企业功能"
+        }
+      },
+      "last_checked_at": "2026-12-07T00:00:00.000Z",
+      "market_analysis": {
+        "market_risk": "低端被免费与开源替代品持续蚕食；反馈管理易被项目管理套件原生吸收；AI 直接从支持对话提炼需求可能绕过「板」这种形态。",
+        "alternatives": [
+          "Featurebase",
+          "Nolt",
+          "Frill",
+          "GitHub Issues/Discussions",
+          "Spreadsheets and support inboxes"
+        ],
+        "buyer_intent": "买家是想「让用户觉得被倾听」同时把需求优先级排明白的产品团队；企业买家进一步要把反馈直接对账到销售管道。",
+        "market_stage": "Mature",
+        "timing_reason": "2017 年前后 SaaS 公司集体意识到「公开路线图」是信任工具；近年 AI 整理反馈的能力又给品类添了二次卖点。",
+        "demand_signals": [
+          "The pricing page lists a free tier, Pro at $79/month, and custom enterprise",
+          "The pricing axis is tracked feedback users, not seats",
+          "The enterprise tier is positioned as tying feedback to opportunity revenue"
+        ],
+        "market_risk_en": "The low end erodes under free and open-source alternatives, project suites can absorb feedback natively, and AI distilling needs straight from support conversations may bypass the board format entirely.",
+        "buyer_intent_en": "Buyers are product teams that want users to feel heard while getting priorities straight, and enterprise buyers further want feedback reconciled against the sales pipeline.",
+        "differentiation": "先行者品牌与闭环完整度（反馈→路线图→更新日志）是主差异；按被追踪用户计价让小团队全员可用，规避了坐席制「少开账号」的内耗。",
+        "market_category": "Product Feedback / Roadmap Tools",
+        "timing_reason_en": "Around 2017 SaaS companies collectively discovered public roadmaps as trust devices, and lately AI-assisted feedback digestion added a second pitch to the category.",
+        "competitor_density": "High",
+        "differentiation_en": "First-mover brand and loop completeness (feedback to roadmap to changelog) are the main edge, while tracked-user pricing lets small teams onboard everyone, avoiding the seat-rationing friction of per-seat rivals.",
+        "localization_opportunity": "非英语用户群的反馈板（界面与通知的本地化、本地社交登录）仍是空位，但该品类天然随客户的语言走而非供应商的。",
+        "localization_opportunity_en": "Boards for non-English user bases, localized UI, notifications, and social logins, remain open, though the category naturally follows the customer's language rather than the vendor's."
+      },
+      "product_breakdown": {
+        "core_job": "把散落在各渠道的用户需求收进一块可投票的板，让「下一个做什么」有据可依且对用户有交代。",
+        "data_moat": "单客户的反馈资产属于客户；平台壁垒在闭环产品形态与品牌，先行者身位大于数据。",
+        "aha_moment": "第一次看到三个不同渠道来的同一个需求被合并成一条、带着 40 票躺在板上——优先级争论当场终结。",
+        "onboarding": "注册建板 → 嵌入产品或发链接 → 用户提交与投票 → 连通路线图与更新日志。",
+        "core_job_en": "Gather scattered user requests onto one votable board so what-to-build-next has evidence behind it and users get an answer.",
+        "data_moat_en": "Each customer's feedback asset is their own; the platform's defense is the closed-loop product shape and brand, with first-mover position mattering more than data.",
+        "product_risk": "品类低端免费化与套件化双向挤压；按用户数计价在客户削减成本周期里首当其冲被审查。",
+        "aha_moment_en": "Seeing the same request from three channels merged into one entry sitting on the board with 40 votes: the prioritization argument ends on the spot.",
+        "onboarding_en": "Create a board after signup, embed it or share the link, let users submit and vote, then wire the roadmap and changelog.",
+        "paid_features": [
+          "更高被追踪用户额度",
+          "高级隐私与权限",
+          "商机收入关联",
+          "企业集成"
+        ],
+        "product_risk_en": "The category is squeezed by free tools below and suites above, and user-indexed pricing is first in line for scrutiny when customers cut costs.",
+        "usage_frequency": "weekly",
+        "workflow_lockin": "投票与用户身份数据难以无损迁移；公开路线图的 URL 已分发给整个用户群。",
+        "paid_features_en": [
+          "Higher tracked-user volume",
+          "Advanced privacy and permissions",
+          "Opportunity-revenue linking",
+          "Enterprise integrations"
+        ],
+        "must_have_features": [
+          "反馈板与投票",
+          "重复合并",
+          "路线图视图",
+          "更新日志闭环",
+          "用户身份关联"
+        ],
+        "workflow_lockin_en": "Votes and user-identity data resist lossless migration, and the public roadmap URL is already in the whole user base's hands.",
+        "must_have_features_en": [
+          "Feedback boards with voting",
+          "Duplicate merging",
+          "Roadmap views",
+          "Changelog loop",
+          "User identity linking"
+        ]
+      },
+      "reusable_patterns": {
+        "best_for": "面向 SaaS 团队销售、产品价值与终端用户规模正相关、能长期公开经营的小团队。",
+        "best_for_en": "Small teams selling to SaaS companies, whose value correlates with end-user scale, willing to operate publicly for years.",
+        "mvp_version": "单板 + 投票 + 手动状态更新，免费到 25 个提交者；路线图与身份关联后置。",
+        "pattern_name": "计价绑客户的用户群规模，让付费由客户的增长自动触发",
+        "risk_warning": "按用户数计价需要可信的计数与去重口径，否则每次续费都是争议现场；品类形态可能被 AI 原生方案重做，先行者资产并非永久。",
+        "what_to_copy": "若产品价值随「客户的用户数」放大，把计价绑上去并把免费线画在验证流程够用的位置（25 人即是）；让全团队免费用，消灭坐席内耗。",
+        "why_it_works": "被追踪用户数是客户产品健康度的代理指标：它增长时客户正值扩张心态，付费阻力最小；它不增长时客户也没被坐席费惩罚——计价轴自动做了客户分层。",
+        "mvp_version_en": "One board, voting, manual status updates, free to 25 submitters; roadmaps and identity linking come later.",
+        "pattern_name_en": "Index pricing to the customer's user base so their growth triggers payment",
+        "risk_warning_en": "User-indexed pricing demands trustworthy counting and dedup or every renewal becomes a dispute, and AI-native approaches may remake the category, so first-mover assets are not forever.",
+        "what_to_copy_en": "If value scales with the customer's user count, bind pricing to it, draw the free line exactly where workflow validation ends (25 users does), and let the whole team in free to kill seat rationing.",
+        "why_it_works_en": "Tracked users proxy the customer's product health: when it grows the customer is in expansion mood with minimal payment resistance, and when it stalls nobody is punished with seat fees, so the axis segments customers automatically.",
+        "what_not_to_copy": "不要照搬其先行者位置——公开板的网络效应属于最早铺开的玩家；也不要在没有身份关联与去重能力时按用户数计费，数错数是信任事故。",
+        "suggested_channel": "客户公开板的署名回链 + 品类词对比页 + 创始人公开复盘。",
+        "suggested_pricing": "免费 20–30 个被追踪用户；主力档 $50–90/月（年付），按用户量阶梯上调。",
+        "what_not_to_copy_en": "Do not copy the first-mover position, since public-board network effects belong to whoever spread earliest; and do not bill by user count without identity linking and dedup, because miscounting is a trust incident.",
+        "suggested_channel_en": "Attribution backlinks on customers' public boards, category comparison pages, and founder retrospectives.",
+        "suggested_pricing_en": "Free for 20-30 tracked users, a core tier at $50-90/month billed yearly, stepping up with volume."
+      },
+      "one_line_insight_en": "Canny indexes feedback-management pricing to tracked feedback users rather than seats: free for 25, Pro at $79/month billed yearly, and an enterprise tier positioned as tying feedback to opportunity revenue, so the more seriously a customer's users engage, the more Canny earns, another case of a pricing axis moving with customer value.",
+      "one_line_insight_zh": "Canny 把用户反馈管理的计价绑在「被追踪的反馈用户数」上而不是坐席上：免费 25 人、Pro $79/月（年付）、企业档直接定位成「把反馈与商机收入挂钩」——客户的产品越被用户认真使用，Canny 收得越多，又一例价格与客户价值同向的计价轴。",
+      "acquisition_operations": {
+        "seo_strategy": "品类词（feature request tool、customer feedback）与竞品对比页；客户公开板的子域/署名构成天然外链网。",
+        "content_format": [
+          "Founder retrospectives",
+          "Comparison pages",
+          "Product guides",
+          "Changelog posts"
+        ],
+        "conversion_path": "在别家产品的反馈板上见过 → 免费档建板收前 25 人反馈 → 用户群增长越线 → Pro 年付 → 规模与销售对账需求上企业档。",
+        "primary_channel": "Product-led growth and self-distribution through public feedback boards",
+        "seo_strategy_en": "Category terms like feature-request tool plus comparison pages, with customers' public boards and attribution forming a natural backlink web.",
+        "social_strategy": "两位创始人多年公开写经营复盘（收入里程碑、远程团队实践），在独立软件圈层建立了长期信任。",
+        "operation_tactics": [
+          "把计价绑在客户用户群规模上随客户成长收费",
+          "公开板署名做被动分发",
+          "创始人长期公开经营复盘积累圈层信任"
+        ],
+        "affiliate_strategy": "无重度联盟体系；公开板署名是主要的被动获客面。",
+        "community_strategy": "每一块公开反馈板都是面向该产品用户群的展示位——产品的使用者本身就是潜在买家画像。",
+        "conversion_path_en": "Seen on another product's board -> start a free board for the first 25 tracked users -> the user base outgrows the cap -> Pro billed yearly -> scale and pipeline reconciliation reach enterprise.",
+        "publishing_cadence": "Steady founder and product publishing over years",
+        "secondary_channels": [
+          "Public boards carrying product attribution",
+          "Comparison SEO",
+          "Founder writing",
+          "Integrations marketplaces"
+        ],
+        "social_strategy_en": "Both founders spent years writing public retrospectives on revenue milestones and remote-team practice, banking long-term trust in the indie-software circle.",
+        "retention_mechanism": "投票历史与路线图承诺的公开性让下线成本不只是数据迁移，更是对用户群的失信。",
+        "first_traffic_source": "创始人公开构建记录与早期科技公司客户的公开反馈板",
+        "free_to_paid_trigger": "被追踪用户数越线即付费；这条线由客户自己的增长推动，供应商只需等待。",
+        "operation_tactics_en": [
+          "Index pricing to the customer's user-base size and grow with them",
+          "Distribute passively through public-board attribution",
+          "Bank circle trust with years of founder retrospectives"
+        ],
+        "affiliate_strategy_en": "No heavy affiliate machine; attribution on public boards is the main passive surface.",
+        "community_strategy_en": "Every public board is a showcase to that product's user base, and the people using boards are themselves the buyer profile.",
+        "retention_mechanism_en": "The public nature of voting history and roadmap promises makes going dark a breach of faith with users, not just a data migration.",
+        "first_traffic_source_en": "The founders' build-in-public record and early tech customers' public boards",
+        "free_to_paid_trigger_en": "Crossing the tracked-user line triggers payment, and the customer's own growth pushes that line while the vendor simply waits.",
+        "founder_brand_dependency": true
+      },
+      "replication_difficulty": "Medium"
+    },
+    {
       "id": "carrd",
       "faq": [
         {
@@ -5184,6 +5491,564 @@
       "replication_difficulty": "High"
     },
     {
+      "id": "chatwoot",
+      "slug": "chatwoot",
+      "market": "Global",
+      "status": "published",
+      "sources": [
+        {
+          "id": "chatwoot-pricing",
+          "url": "https://www.chatwoot.com/pricing/",
+          "notes": "Read first-hand 2026-12-07: Hacker $0 (2 agents, 500 conversations/mo, 30-day retention), Startups $19/agent/mo (1-year retention), Business $39 (2-year, most popular), Enterprise $99 (3-year); 15-day free trial; page claims 15,000+ organizations (company-stated); self-hosted plans listed separately.",
+          "title": "Chatwoot official pricing page",
+          "source_type": "official",
+          "collected_at": "2026-12-07T00:00:00.000Z",
+          "evidence_level": "B"
+        },
+        {
+          "id": "chatwoot-home",
+          "url": "https://www.chatwoot.com/",
+          "notes": "Product mechanism: multi-channel inbox, widget, automation.",
+          "title": "Chatwoot official product page",
+          "source_type": "official",
+          "collected_at": "2026-12-07T00:00:00.000Z",
+          "evidence_level": "B"
+        },
+        {
+          "id": "chatwoot-github",
+          "url": "https://github.com/chatwoot/chatwoot",
+          "notes": "Self-hostable open-source codebase and maintenance activity. Revenue is not disclosed on reviewed pages, so no figure is claimed.",
+          "title": "Chatwoot open-source repository (GitHub)",
+          "source_type": "official",
+          "collected_at": "2026-12-07T00:00:00.000Z",
+          "evidence_level": "B"
+        }
+      ],
+      "category": "Customer Support",
+      "logo_url": "https://www.chatwoot.com/favicon.ico",
+      "team_size": 0,
+      "created_at": "2026-12-07T00:00:00.000Z",
+      "summary_en": "Chatwoot, started in 2019, is an open-source customer support platform: a multi-channel inbox (web widget, email, social channels), team collaboration, and automation. The code is self-hostable with self-hosted plans listed separately; the cloud pricing page shows four tiers: Hacker free (2 agents, 500 conversations/month, 30-day retention), Startups at $19/agent/month (1-year retention), Business at $39 (2 years, marked most popular), and Enterprise at $99 (3 years), all with a 15-day trial. The page claims 15,000+ organizations served (company-stated). Revenue is not disclosed.",
+      "summary_zh": "Chatwoot 是 2019 年启动的开源客服平台：多渠道收件箱（网页挂件、邮件、社交渠道）、团队协作与自动化。代码开源可自托管，自托管方案单列；云版定价页公开四档：Hacker 免费档（2 坐席、每月 500 条会话、数据保留 30 天）、Startups $19/坐席/月（保留 1 年）、Business $39（保留 2 年，标注最受欢迎）、Enterprise $99（保留 3 年），全档 15 天免费试用。页面宣称服务 15,000 多个组织（公司自述口径）。营收未公开。",
+      "updated_at": "2026-12-07T00:00:00.000Z",
+      "launch_year": 2019,
+      "publication": {
+        "key": "68f46590264b6475720c8020dcfa0d331c602f869889af95977395f5e5c82581",
+        "publish_at": "2026-12-08T09:00:00.000Z",
+        "approved_at": "2026-12-07T07:12:48.682Z",
+        "content_hash": "cca99950c4953e85901dcea368c524d5ecff13772a1d432f5477f083bf443893"
+      },
+      "reviewed_at": "2026-12-07T07:12:48.682Z",
+      "reviewed_by": "session-review-2026-12-07",
+      "website_url": "https://www.chatwoot.com/",
+      "founder_name": "Nithin David Thomas, Pranav Raj S",
+      "founder_type": "VC-backed",
+      "last_updated": "2026-12-07T00:00:00.000Z",
+      "product_name": "Chatwoot",
+      "product_type": "Open-source customer support platform",
+      "revenue_model": {
+        "free_plan": true,
+        "paid_trigger": "免费档的 2 坐席与每月 500 条会话在真实客服团队面前很快见顶；数据保留 30 天对任何在意客户历史的公司都不够——保留期与坐席数一起把增长中的团队推上付费档。",
+        "revenue_type": "unknown",
+        "pricing_tiers": [
+          {
+            "name": "Hacker",
+            "price": "$0",
+            "features": [
+              "Up to 2 agents",
+              "500 conversations per month",
+              "30-day data retention"
+            ],
+            "interval": "month"
+          },
+          {
+            "name": "Startups",
+            "price": "$19",
+            "features": [
+              "Per agent per month",
+              "1-year data retention",
+              "15-day free trial"
+            ],
+            "interval": "month"
+          },
+          {
+            "name": "Business",
+            "price": "$39",
+            "features": [
+              "Per agent per month",
+              "2-year data retention",
+              "Most popular tier"
+            ],
+            "interval": "month"
+          },
+          {
+            "name": "Enterprise",
+            "price": "$99",
+            "features": [
+              "Per agent per month",
+              "3-year data retention",
+              "Enterprise support"
+            ],
+            "interval": "month"
+          }
+        ],
+        "revenue_range": "Not publicly disclosed",
+        "renewal_reason": "客服对话史是客户关系的档案：保留期按档位计价意味着停订就开始丢历史；渠道接入与自动化规则也沉淀在平台内。",
+        "revenue_amount": 0,
+        "paid_trigger_en": "Two agents and 500 monthly conversations cap out quickly for a real support team, and 30-day retention fails any company that cares about customer history, so retention and seats together push growing teams to paid tiers.",
+        "renewal_reason_en": "Support history is the archive of customer relationships: retention priced by tier means cancelling starts losing history, while channel hookups and automation rules also accumulate in the platform.",
+        "monetization_model": [
+          "Subscription",
+          "Per-agent pricing",
+          "Open-core hosting"
+        ],
+        "gross_margin_estimate": "Not disclosed"
+      },
+      "reviewed_hash": "cca99950c4953e85901dcea368c524d5ecff13772a1d432f5477f083bf443893",
+      "evidence_level": "C",
+      "display_locales": {
+        "en": {
+          "sources.chatwoot-home.title": "Chatwoot official product page",
+          "sources.chatwoot-github.title": "Chatwoot open-source repository (GitHub)",
+          "sources.chatwoot-pricing.title": "Chatwoot official pricing page",
+          "market_analysis.demand_signals.0": "The pricing page claims 15,000+ organizations served (company-stated)",
+          "market_analysis.demand_signals.1": "Four public cloud tiers billed per agent and layered by data retention",
+          "market_analysis.demand_signals.2": "A long-active open-source repository runs alongside the hosted cloud",
+          "acquisition_operations.primary_channel": "Open-source community distribution and self-host-to-cloud conversion"
+        },
+        "zh": {
+          "sources.chatwoot-home.title": "Chatwoot 官网产品页",
+          "sources.chatwoot-github.title": "Chatwoot 开源仓库（GitHub）",
+          "sources.chatwoot-pricing.title": "Chatwoot 官方定价页",
+          "market_analysis.demand_signals.0": "定价页宣称服务 15,000 多个组织（公司自述）",
+          "market_analysis.demand_signals.1": "云版四档公开定价，按坐席计费并以数据保留期分层",
+          "market_analysis.demand_signals.2": "开源仓库长期活跃，自托管与云版并行",
+          "revenue_model.monetization_model.1": "按坐席计费",
+          "revenue_model.monetization_model.2": "开源核心托管服务",
+          "acquisition_operations.primary_channel": "开源社区分发与自托管用户转化",
+          "revenue_model.pricing_tiers.0.features.0": "最多 2 个坐席",
+          "revenue_model.pricing_tiers.0.features.1": "每月 500 条会话",
+          "revenue_model.pricing_tiers.0.features.2": "数据保留 30 天",
+          "revenue_model.pricing_tiers.1.features.0": "按坐席按月计费",
+          "revenue_model.pricing_tiers.1.features.1": "数据保留 1 年",
+          "revenue_model.pricing_tiers.1.features.2": "15 天免费试用",
+          "revenue_model.pricing_tiers.2.features.0": "按坐席按月计费",
+          "revenue_model.pricing_tiers.2.features.1": "数据保留 2 年",
+          "revenue_model.pricing_tiers.2.features.2": "最受欢迎档位",
+          "revenue_model.pricing_tiers.3.features.0": "按坐席按月计费",
+          "revenue_model.pricing_tiers.3.features.1": "数据保留 3 年",
+          "revenue_model.pricing_tiers.3.features.2": "企业级支持"
+        }
+      },
+      "last_checked_at": "2026-12-07T00:00:00.000Z",
+      "market_analysis": {
+        "market_risk": "开源版分流付费意愿最强的技术团队；客服平台的渠道接口（WhatsApp、社交平台）政策多变；AI 客服浪潮可能重构品类的价值分配。",
+        "alternatives": [
+          "Intercom",
+          "Zendesk",
+          "Crisp",
+          "Freshdesk",
+          "Self-hosted Chatwoot"
+        ],
+        "buyer_intent": "买家分两类：预算敏感或数据敏感的团队要自托管的控制权；多数团队要「比 Intercom 便宜一个量级的坐席价」——两类都从同一个开源仓库进入漏斗。",
+        "market_stage": "Mature",
+        "timing_reason": "Intercom 等巨头连年涨价并转向按解决量计费，制造了一批预算型流亡客户；数据合规要求上升又让自托管选项变成采购加分项。",
+        "demand_signals": [
+          "The pricing page claims 15,000+ organizations served (company-stated)",
+          "Four public cloud tiers billed per agent and layered by data retention",
+          "A long-active open-source repository runs alongside the hosted cloud"
+        ],
+        "market_risk_en": "The open-source edition diverts the most capable would-be payers, channel APIs like WhatsApp shift policies constantly, and the AI-support wave may redistribute value in the category.",
+        "buyer_intent_en": "Buyers split in two: budget- or data-sensitive teams want self-hosted control, while most teams want per-agent prices an order cheaper than Intercom; both enter the funnel through the same open-source repository.",
+        "differentiation": "品类内少见的全功能开源替代品：数据主权与可定制性是闭源巨头给不了的；云版再用保留期而非功能阉割做档位，付费理由清晰。",
+        "market_category": "Customer Support Software",
+        "timing_reason_en": "Years of incumbent price hikes and the shift to outcome-based billing created budget refugees, while rising data-compliance demands turned self-hosting into a procurement plus.",
+        "competitor_density": "High",
+        "differentiation_en": "A rare full-featured open-source alternative in the category: data sovereignty and customizability that closed incumbents cannot offer, with cloud tiers layered by retention rather than crippled features.",
+        "localization_opportunity": "本地渠道接入（微信、WhatsApp 区域合规）与数据驻留要求是自托管开源方案的天然区域优势。",
+        "localization_opportunity_en": "Local channel integrations (WeChat, regional WhatsApp compliance) and data-residency requirements are natural regional advantages for a self-hostable open-source option."
+      },
+      "product_breakdown": {
+        "core_job": "把网页、邮件和社交渠道的客户对话收进一个团队收件箱，并留下可追溯的历史。",
+        "data_moat": "无跨客户数据壁垒；单客户的对话史属于客户，平台靠开源生态与渠道覆盖维持优势。",
+        "aha_moment": "第一条来自自家网站挂件的客户消息出现在团队收件箱里，同事可以直接接手——客服从个人邮箱里解放出来。",
+        "onboarding": "注册云版或 Docker 自托管 → 接入网页挂件与邮箱 → 邀请坐席 → 配置分配与自动化。",
+        "core_job_en": "Pull customer conversations from web, email, and social channels into one team inbox with a traceable history.",
+        "data_moat_en": "No cross-customer data moat; each customer's history is their own, and the platform's edge rests on the open-source ecosystem and channel coverage.",
+        "product_risk": "第三方渠道接口（WhatsApp、Instagram 等）的政策与费用变化直接影响核心功能；开源版的维护义务是永久成本。",
+        "aha_moment_en": "The first customer message from your own site's widget lands in the shared inbox where a teammate can take over: support escapes personal email.",
+        "onboarding_en": "Sign up for cloud or self-host via Docker, connect the widget and email, invite agents, and configure assignment and automation.",
+        "paid_features": [
+          "更多坐席",
+          "更长数据保留（1/2/3 年）",
+          "高级支持"
+        ],
+        "product_risk_en": "Policy and fee changes in third-party channel APIs (WhatsApp, Instagram) hit the core directly, and maintaining the open-source edition is a perpetual cost.",
+        "usage_frequency": "daily",
+        "workflow_lockin": "渠道迁移、历史导出与团队再培训三重成本叠加；保留期档位把「不想丢历史」变成显性续费动机。",
+        "paid_features_en": [
+          "More agents",
+          "Longer data retention (1/2/3 years)",
+          "Premium support"
+        ],
+        "must_have_features": [
+          "多渠道统一收件箱",
+          "网页聊天挂件",
+          "团队分配与协作",
+          "自动化规则",
+          "报表"
+        ],
+        "workflow_lockin_en": "Channel migration, history export, and team retraining stack as switching costs, while retention tiers make keeping history an explicit renewal motive.",
+        "must_have_features_en": [
+          "A unified multi-channel inbox",
+          "Web chat widget",
+          "Team assignment and collaboration",
+          "Automation rules",
+          "Reporting"
+        ]
+      },
+      "reusable_patterns": {
+        "best_for": "能长期维护开源项目、理解客服合规需求、接受低坐席单价走量模式的团队。",
+        "best_for_en": "Teams able to maintain open source long-term, fluent in support-compliance needs, and comfortable with low per-seat prices at volume.",
+        "mvp_version": "单渠道（网页挂件）共享收件箱 + 基础分配，开源发布；渠道与自动化随云版逐步加入。",
+        "pattern_name": "开源承接巨头流亡客户 + 合规资产计价",
+        "risk_warning": "按坐席的低价策略需要可观客户量才能支撑全渠道工程投入；渠道平台一次政策变化可能同时打击全体客户。",
+        "what_to_copy": "盯住品类巨头的涨价与计费改制时点做承接内容；寻找像保留期这样「客户需求单调上升」的计价维度，替代功能阉割。",
+        "why_it_works": "巨头涨价替开源替代品做了市场教育；而数据保留期是少见的「越久越值钱、边际成本却可控」的计价轴——客户的合规与档案需求随经营年限单调上升。",
+        "mvp_version_en": "A single-channel (web widget) shared inbox with basic assignment, released open source; channels and automation arrive with the cloud tier.",
+        "pattern_name_en": "Catch incumbents' refugees with open source, then price on a compliance asset",
+        "risk_warning_en": "Cheap per-seat pricing needs serious customer volume to fund the omnichannel engineering, and one channel-platform policy change can hit every customer at once.",
+        "what_to_copy_en": "Time your switch content to incumbents' price hikes and billing overhauls, and hunt for pricing axes like retention where customer need rises monotonically, instead of crippling features.",
+        "why_it_works_en": "Incumbent price hikes educate the market for the open alternative, and data retention is a rare pricing axis that grows more valuable with time at controllable marginal cost, since compliance and archive needs rise monotonically with business age.",
+        "what_not_to_copy": "不要低估全功能客服平台的工程面——多渠道接口维护是长期重投入；也不要把 15,000 组织这类公司自述数字当作可核验事实引用。",
+        "suggested_channel": "「巨头开源替代」搜索词 + GitHub 生态 + 自托管部署目录。",
+        "suggested_pricing": "免费档限坐席与保留期；$15–25/坐席/月起步，保留期随档位延长。",
+        "what_not_to_copy_en": "Do not underestimate the engineering surface of a full support platform, where multi-channel API upkeep is a heavy perpetual investment; and do not cite the company-stated 15,000-organizations figure as verified fact.",
+        "suggested_channel_en": "Open-source-alternative search terms, the GitHub ecosystem, and self-host deployment directories.",
+        "suggested_pricing_en": "A free tier capped on seats and retention, then $15-25 per agent monthly with retention extending by tier."
+      },
+      "one_line_insight_en": "Chatwoot fights Intercom and Zendesk with a free self-hostable open-source core plus per-agent cloud tiers ($0/$19/$39/$99 per agent monthly) layered not by features but by data retention (30 days/1/2/3 years), turning conversation history, a compliance asset, into the pricing axis.",
+      "one_line_insight_zh": "Chatwoot 用「开源自托管免费 + 云版按坐席收费」对打 Intercom/Zendesk，云版四档（$0/$19/$39/$99 每坐席每月）的分层轴不是功能而是数据保留期（30 天/1 年/2 年/3 年）——把客服对话史这种合规资产做成了计价维度。",
+      "acquisition_operations": {
+        "seo_strategy": "吃「Intercom 开源替代」类高意图搜索；文档与自托管指南覆盖部署类长尾词。",
+        "content_format": [
+          "Documentation and self-host guides",
+          "Release changelogs",
+          "Comparison pages",
+          "Community discussions"
+        ],
+        "conversion_path": "搜索开源替代或经 GitHub 进入 → 自托管或云版试用 → 团队与渠道接入沉淀 → 坐席数与保留期需求触发付费/升级。",
+        "primary_channel": "Open-source community distribution and self-host-to-cloud conversion",
+        "seo_strategy_en": "Captures high-intent open-source-alternative-to-Intercom searches, with docs and self-hosting guides covering deployment long-tail terms.",
+        "social_strategy": "以项目与社区的声音为主，不依赖创始人个人品牌；发布更新与社区贡献是主要内容。",
+        "operation_tactics": [
+          "开源承接巨头涨价制造的流亡客户",
+          "用数据保留期而非功能做档位阶梯",
+          "自托管与云版共用同一条信任漏斗"
+        ],
+        "affiliate_strategy": "无显著联盟体系；自托管实例的页面署名与口碑承担传播。",
+        "community_strategy": "GitHub 与社区论坛承担支持与路线图讨论；贡献者生态既是产品质量来源也是分发网络。",
+        "conversion_path_en": "Arrive via open-source-alternative search or GitHub -> self-host or start a cloud trial -> teams and channels settle in -> seats and retention needs trigger payment and upgrades.",
+        "publishing_cadence": "Steady release-driven publishing",
+        "secondary_channels": [
+          "GitHub stars and contributors",
+          "Alternative-to comparison search",
+          "Docker/self-host directories",
+          "Community forum"
+        ],
+        "social_strategy_en": "Speaks with a project and community voice rather than founder personal branding; releases and community contributions are the main content.",
+        "retention_mechanism": "对话史、渠道接入、自动化规则与团队习惯四重沉淀；保留期计价让历史数据本身成为续费理由。",
+        "first_traffic_source": "开源仓库在开发者社区的传播",
+        "free_to_paid_trigger": "自托管者为省运维转云；云免费档被坐席上限与 30 天保留期推上付费——两条路径同归于按坐席订阅。",
+        "operation_tactics_en": [
+          "Catch budget refugees created by incumbent price hikes with open source",
+          "Layer tiers by data retention instead of features",
+          "Run self-hosted and cloud through one trust funnel"
+        ],
+        "affiliate_strategy_en": "No significant affiliate program; attribution on self-hosted instances and word of mouth do the spreading.",
+        "community_strategy_en": "GitHub and the community forum carry support and roadmap debate; the contributor ecosystem is both a quality source and a distribution network.",
+        "retention_mechanism_en": "Conversation history, channel hookups, automation rules, and team habit all accumulate, and retention-based pricing makes the history itself the renewal reason.",
+        "first_traffic_source_en": "The open-source repository spreading through developer communities",
+        "free_to_paid_trigger_en": "Self-hosters convert to cloud to shed ops burden; free-cloud users hit the agent cap and 30-day retention; both roads converge on per-agent subscriptions.",
+        "founder_brand_dependency": false
+      },
+      "replication_difficulty": "High"
+    },
+    {
+      "id": "clockworkpi",
+      "slug": "clockworkpi",
+      "market": "Global",
+      "status": "published",
+      "sources": [
+        {
+          "id": "clockworkpi-shop",
+          "url": "https://www.clockworkpi.com/shop",
+          "notes": "Read first-hand 2026-12-09: PicoCalc Kit $89, uConsole Kit CM4 Lite $129, uConsole Kit A-04 $165, core module $49, uConsole mainboard $39; several SKUs out of stock (batch production); all one-time purchases.",
+          "title": "ClockworkPi self-run store (pricing page)",
+          "source_type": "official",
+          "collected_at": "2026-12-09T00:00:00.000Z",
+          "evidence_level": "B"
+        },
+        {
+          "id": "clockworkpi-home",
+          "url": "https://www.clockworkpi.com/",
+          "notes": "Product line and positioning as stated by the site.",
+          "title": "ClockworkPi official product page",
+          "source_type": "official",
+          "collected_at": "2026-12-09T00:00:00.000Z",
+          "evidence_level": "B"
+        },
+        {
+          "id": "clockworkpi-github",
+          "url": "https://github.com/clockworkpi",
+          "notes": "Public schematics and OS resources. Team size, founder identity, and revenue are not disclosed on reviewed pages, so none are claimed.",
+          "title": "ClockworkPi open-source hardware repositories (GitHub)",
+          "source_type": "official",
+          "collected_at": "2026-12-09T00:00:00.000Z",
+          "evidence_level": "B"
+        }
+      ],
+      "category": "Hardware",
+      "logo_url": "https://www.clockworkpi.com/favicon.ico",
+      "team_size": 0,
+      "created_at": "2026-12-09T00:00:00.000Z",
+      "summary_en": "ClockworkPi, a small-team open-source hardware brand that started with the GameShell handheld kit in 2018, now sells assemble-yourself portable computing devices: the PicoCalc kit at $89, the modular uConsole kit at $129 (CM4 Lite) and $165 (A-04), with the core compute module at $49 and the mainboard at $39 sold separately. Everything is a one-time purchase with no subscription. Schematics and OS images are public on GitHub, and several SKUs on the self-run store showed sold-out status at check time (batch production). Team and revenue are not publicly disclosed.",
+      "summary_zh": "ClockworkPi 是 2018 年以 GameShell 掌机套件起步的小团队开源硬件品牌，现行产品线为可组装的掌上计算设备：PicoCalc 套件 $89、模块化掌上终端 uConsole 套件 $129（CM4 Lite 配置）与 $165（A-04 配置），核心计算模块 $49、主板 $39 单卖。全部一次性买断、无订阅。硬件原理图与系统镜像在 GitHub 公开，自营商店多个 SKU 实测处于售罄状态（批次制生产）。团队与营收均未公开披露。",
+      "updated_at": "2026-12-09T00:00:00.000Z",
+      "launch_year": 2018,
+      "publication": {
+        "key": "d264cff06ad9e1f3d8b21cce828ccb51ec5de6ffcfb4376df90f34528e7b4c80",
+        "publish_at": "2026-12-11T09:00:00.000Z",
+        "approved_at": "2026-12-09T04:22:36.927Z",
+        "content_hash": "dfab691a5a39283e1dc9211d8e4d8583b60b9cd97ac6d466590837ad29460399"
+      },
+      "reviewed_at": "2026-12-09T04:22:36.927Z",
+      "reviewed_by": "session-review-2026-12-09",
+      "website_url": "https://www.clockworkpi.com/",
+      "founder_name": "Not disclosed",
+      "founder_type": "small team",
+      "last_updated": "2026-12-09T00:00:00.000Z",
+      "product_name": "ClockworkPi",
+      "product_type": "Open-source handheld computing kits",
+      "revenue_model": {
+        "free_plan": false,
+        "paid_trigger": "硬件没有免费档：想把 GitHub 上的开源设计变成手里能用的设备，就要买套件——付费的是制造、供应链与品控，不是信息本身。",
+        "revenue_type": "unknown",
+        "pricing_tiers": [
+          {
+            "name": "PicoCalc Kit",
+            "price": "$89",
+            "features": [
+              "Assemble-yourself handheld calculator kit",
+              "One-time purchase"
+            ],
+            "interval": "one-time"
+          },
+          {
+            "name": "uConsole Kit (CM4 Lite)",
+            "price": "$129",
+            "features": [
+              "Modular handheld terminal kit, CM4 Lite configuration",
+              "One-time purchase"
+            ],
+            "interval": "one-time"
+          },
+          {
+            "name": "uConsole Kit (A-04)",
+            "price": "$165",
+            "features": [
+              "Modular handheld terminal kit, A-04 configuration",
+              "One-time purchase"
+            ],
+            "interval": "one-time"
+          },
+          {
+            "name": "Core modules & mainboards",
+            "price": "$39",
+            "features": [
+              "Compute module and mainboard sold separately ($39-49)",
+              "For repair and upgrades, one-time purchase"
+            ],
+            "interval": "one-time"
+          }
+        ],
+        "revenue_range": "Not publicly disclosed",
+        "renewal_reason": "一次性买断没有续费，但模块化设计制造了复购：核心模块与主板单卖（$39–49），老用户以升级件代替整机换新；社区归属感驱动新品类套件的重复购买。",
+        "revenue_amount": 0,
+        "paid_trigger_en": "Hardware has no free tier: turning the open designs on GitHub into a working device in your hands means buying the kit — what is paid for is manufacturing, supply chain, and quality control, not the information itself.",
+        "renewal_reason_en": "One-time purchases have no renewal, but modularity manufactures repeat purchases: cores and mainboards sell separately ($39-49) so owners upgrade parts instead of replacing devices, while community belonging drives repeat kit purchases across new product lines.",
+        "monetization_model": [
+          "One-time",
+          "Kits and modules sold separately"
+        ],
+        "gross_margin_estimate": "Not disclosed"
+      },
+      "reviewed_hash": "dfab691a5a39283e1dc9211d8e4d8583b60b9cd97ac6d466590837ad29460399",
+      "evidence_level": "C",
+      "display_locales": {
+        "en": {
+          "sources.clockworkpi-home.title": "ClockworkPi official product page",
+          "sources.clockworkpi-shop.title": "ClockworkPi self-run store (pricing page)",
+          "market_analysis.demand_signals.0": "The self-run store lists multiple kit price points ($39-165), all one-time purchases",
+          "market_analysis.demand_signals.1": "Hardware schematics and OS images are published on GitHub",
+          "market_analysis.demand_signals.2": "Several SKUs show sold-out status (batch production, observed on the page)",
+          "sources.clockworkpi-github.title": "ClockworkPi open-source hardware repositories (GitHub)",
+          "acquisition_operations.primary_channel": "Open-source hardware community and maker word of mouth"
+        },
+        "zh": {
+          "founder_name": "官网未披露",
+          "sources.clockworkpi-home.title": "ClockworkPi 官网产品页",
+          "sources.clockworkpi-shop.title": "ClockworkPi 自营商店（价格页）",
+          "market_analysis.demand_signals.0": "自营商店公开多个套件价位（$39–165），全部一次性买断",
+          "market_analysis.demand_signals.1": "硬件原理图与系统镜像在 GitHub 公开",
+          "market_analysis.demand_signals.2": "多个 SKU 处于售罄状态（批次制生产，页面实测）",
+          "sources.clockworkpi-github.title": "ClockworkPi 开源硬件仓库（GitHub）",
+          "revenue_model.monetization_model.0": "一次性买断",
+          "revenue_model.monetization_model.1": "套件与模块分拆销售",
+          "acquisition_operations.primary_channel": "开源硬件社区与创客口碑",
+          "revenue_model.pricing_tiers.0.features.0": "组装式掌上计算器套件",
+          "revenue_model.pricing_tiers.0.features.1": "一次性买断",
+          "revenue_model.pricing_tiers.1.features.0": "模块化掌上终端套件（CM4 Lite 配置）",
+          "revenue_model.pricing_tiers.1.features.1": "一次性买断",
+          "revenue_model.pricing_tiers.2.features.0": "模块化掌上终端套件（A-04 配置）",
+          "revenue_model.pricing_tiers.2.features.1": "一次性买断",
+          "revenue_model.pricing_tiers.3.features.0": "核心计算模块与主板单卖（$39–49）",
+          "revenue_model.pricing_tiers.3.features.1": "供自修与升级，一次性买断"
+        }
+      },
+      "last_checked_at": "2026-12-09T00:00:00.000Z",
+      "market_analysis": {
+        "market_risk": "供应链与芯片供给直接决定出货（页面上的售罄既是需求证据也是供给风险）；硬件库存与品控的资金占用远高于软件；小众需求天花板明确。",
+        "alternatives": [
+          "Raspberry Pi + DIY enclosures",
+          "Flipper Zero",
+          "MNT Pocket Reform",
+          "Retro handheld brands (Anbernic etc.)",
+          "Used ThinkPads"
+        ],
+        "buyer_intent": "买家是创客与开发者：买的不是最优性价比的计算设备，而是「可理解、可改造、可修理」的开放设备和动手过程本身。",
+        "market_stage": "Growth",
+        "timing_reason": "树莓派生态把嵌入式计算的门槛降到创客可及；「反快消电子、可修理权」的情绪给开放硬件品牌提供了持续的小众需求。",
+        "demand_signals": [
+          "The self-run store lists multiple kit price points ($39-165), all one-time purchases",
+          "Hardware schematics and OS images are published on GitHub",
+          "Several SKUs show sold-out status (batch production, observed on the page)"
+        ],
+        "market_risk_en": "Supply chains and chip availability dictate shipping (the sold-out pages are demand evidence and supply risk at once), hardware inventory and QC tie up far more capital than software, and the niche has a visible ceiling.",
+        "buyer_intent_en": "Buyers are makers and developers: they are not buying the best-value computer but an understandable, hackable, repairable open device and the hands-on process itself.",
+        "differentiation": "全开源（原理图+系统）在消费硬件里仍是稀缺立场；模块化让设备有「可升级的生命周期」，与一次性电子消费品形成对照。",
+        "market_category": "Open-source Hardware / Maker Devices",
+        "timing_reason_en": "The Raspberry Pi ecosystem brought embedded computing within makers' reach, and the right-to-repair, anti-disposable sentiment supplies a durable niche for open hardware brands.",
+        "competitor_density": "Medium",
+        "differentiation_en": "Full openness (schematics plus OS) remains a rare stance in consumer hardware, and modularity gives the device an upgradeable lifecycle in contrast to disposable electronics.",
+        "localization_opportunity": "面向特定教育市场（编程教学套件）与区域配送/认证（CE、FCC 之外的本地认证）是扩展方向，但认证与物流成本前置。",
+        "localization_opportunity_en": "Education-market kits and regional distribution/certification beyond CE and FCC are expansion paths, with certification and logistics costs paid up front."
+      },
+      "product_breakdown": {
+        "core_job": "给创客一台可理解、可组装、可改造的便携计算设备，而不是又一个封闭的消费电子黑盒。",
+        "data_moat": "无数据壁垒；壁垒是开放设计积累的社区信任与模块生态。",
+        "aha_moment": "亲手把一堆零件拧成一台能开机的掌上终端，并意识到从外壳到系统的每一层自己都能改。",
+        "onboarding": "下单等批次发货 → 按文档组装 → 刷写或启动系统镜像 → 进社区找改造方案。",
+        "core_job_en": "Give makers a portable computer they can understand, assemble, and modify, instead of another sealed consumer-electronics black box.",
+        "data_moat_en": "No data moat; the barrier is community trust earned by open designs plus the module ecosystem.",
+        "product_risk": "元器件断供可致整条产品线停摆；开源设计可被抄走（克隆品直接竞价）；物流、关税与售后是软件没有的持续成本。",
+        "aha_moment_en": "Screwing a pile of parts into a handheld that boots, and realizing every layer from the shell to the OS is yours to change.",
+        "onboarding_en": "Order and wait for the batch to ship, assemble per the docs, flash or boot the OS image, then hit the community for mods.",
+        "paid_features": [
+          "实体套件本身",
+          "升级模块与主板",
+          "配件"
+        ],
+        "product_risk_en": "Component shortages can stall a whole line, open designs can be cloned into price-undercutting copies, and logistics, tariffs, and RMA are standing costs software never pays.",
+        "usage_frequency": "weekly",
+        "workflow_lockin": "锁定来自模块生态与社区投入——换品牌意味着放弃已有模块、配件与改造积累。",
+        "paid_features_en": [
+          "The physical kits themselves",
+          "Upgrade modules and mainboards",
+          "Accessories"
+        ],
+        "must_have_features": [
+          "可自行组装的套件形态",
+          "公开的原理图与系统镜像",
+          "模块化核心与主板",
+          "社区固件与文档"
+        ],
+        "workflow_lockin_en": "Lock-in comes from the module ecosystem and community investment; switching brands abandons accumulated modules, accessories, and mods.",
+        "must_have_features_en": [
+          "Assemble-yourself kit format",
+          "Public schematics and OS images",
+          "Modular compute cores and mainboards",
+          "Community firmware and documentation"
+        ]
+      },
+      "reusable_patterns": {
+        "best_for": "有嵌入式/制造经验、能接受小众天花板、愿意用开放换信任的小团队。",
+        "best_for_en": "Small teams with embedded/manufacturing experience who accept a niche ceiling and trade openness for trust.",
+        "mvp_version": "基于成熟计算模块（如树莓派 CM）做一个开源外设或扩展板，小批量预售验证需求，再扩展到整机套件。",
+        "pattern_name": "信息开源、原子收费 + 模块化复购",
+        "risk_warning": "硬件的现金流在发货前全是负的：模具、认证、最小起订量都要预付；一次品控事故的退换货成本可能抹掉整批利润。",
+        "what_to_copy": "把「公开什么、收费什么」沿信息/原子的边界切开；用模块化在买断制里制造复购；用批次制把库存风险转成公开的稀缺信号。",
+        "why_it_works": "开源设计把硬件最贵的信任成本（黑盒疑虑、停产恐惧）降为零，而制造与供应链天然构成收费护城河——抄设计容易、抄供应链难；模块单卖让一次性买断的生意获得了类似订阅的复购曲线。",
+        "mvp_version_en": "Build one open accessory or carrier board on a mature compute module (like the Raspberry Pi CM), validate with a small pre-sold batch, then expand to full kits.",
+        "pattern_name_en": "Open-source the bits, charge for the atoms, and modularize for repeat purchases",
+        "risk_warning_en": "Hardware cash flow is negative until shipment: tooling, certification, and MOQs are prepaid, and one QC incident's returns can erase a whole batch's margin.",
+        "what_to_copy_en": "Split what is free versus paid along the bits/atoms boundary, use modularity to manufacture repeat purchases inside a one-time model, and turn inventory risk into visible scarcity through batch production.",
+        "why_it_works_en": "Open designs zero out hardware's costliest trust problems (black-box doubt, abandonment fear) while manufacturing and supply chain form the natural paid moat — designs are copyable, supply chains are not; module sales give a one-time business a repeat-purchase curve that rhymes with subscriptions.",
+        "what_not_to_copy": "不要在没有供应链与品控能力时启动硬件生意——这是与软件完全不同的资金与运营结构；也不要把批次售罄误读为可无限放大的需求。",
+        "suggested_channel": "开源仓库 + 创客社区 + 用户成品的自然可晒性。",
+        "suggested_pricing": "套件 $79–169 一次性买断；模块与配件 $29–59 单卖构成复购层。",
+        "what_not_to_copy_en": "Do not start a hardware business without supply-chain and QC capability — the capital and operating structure is nothing like software — and do not misread batch sell-outs as infinitely scalable demand.",
+        "suggested_channel_en": "Open repositories, maker communities, and the natural show-off factor of finished builds.",
+        "suggested_pricing_en": "Kits at $79-169 one-time; modules and accessories at $29-59 as the repeat-purchase layer."
+      },
+      "one_line_insight_en": "ClockworkPi ports the open-source-for-trust playbook from software into hardware: schematics and OS images are public on GitHub while the $89-165 physical kits carry the price tag — bits free, atoms paid — and separately sold modules and mainboards ($39-49) let owners upgrade instead of replacing, with batch sell-outs on the store page serving as demand evidence in plain sight.",
+      "one_line_insight_zh": "ClockworkPi 把「开源换信任」的软件打法搬进了硬件：原理图和系统镜像全部公开在 GitHub，收费的是 $89–165 的实体套件——信息免费、原子收钱，模块与主板（$39–49）单卖让老用户升级而不是换机，批次制售罄页面本身就是需求证据。",
+      "acquisition_operations": {
+        "seo_strategy": "不依赖内容营销；产品名本身（uConsole、GameShell）成为搜索词，开源仓库承接技术型搜索。",
+        "content_format": [
+          "Open-source repositories",
+          "Community builds and mods",
+          "Forum threads",
+          "Teardown videos by users"
+        ],
+        "conversion_path": "社区或视频看到成品 → 查看开源仓库建立信任 → 自营店下单套件（或等补货）→ 组装与改造 → 复购模块或新品类套件。",
+        "primary_channel": "Open-source hardware community and maker word of mouth",
+        "seo_strategy_en": "Not content-marketing driven; the product names themselves (uConsole, GameShell) become search terms while the open repositories catch technical queries.",
+        "social_strategy": "用户组装与改造过程天然适合视频与图文分享，产品的「可晒性」承担传播。",
+        "operation_tactics": [
+          "信息开源、原子收费",
+          "模块单卖制造复购",
+          "批次制生产以售罄管理需求与库存"
+        ],
+        "affiliate_strategy": "无联盟体系；用户的成品展示与改造帖是主要的被动获客面。",
+        "community_strategy": "GitHub 与社区论坛承载固件、改造与互助；开放设计让社区贡献直接回流产品生态。",
+        "conversion_path_en": "See a build in a community or video -> inspect the open repositories and build trust -> order a kit from the store (or wait for restock) -> assemble and mod -> repurchase modules or kits in new lines.",
+        "publishing_cadence": "Product-launch driven, community fills the gaps",
+        "secondary_channels": [
+          "GitHub ecosystem",
+          "Maker forums and subreddits",
+          "YouTube teardowns and builds",
+          "Retro computing communities"
+        ],
+        "social_strategy_en": "Assembly and modding are naturally shareable in video and photos; the product's show-off factor does the distribution.",
+        "retention_mechanism": "模块化升级路径、社区归属与跨产品线的收藏心理共同构成复购；没有订阅型留存。",
+        "first_traffic_source": "众筹与创客社区对首款套件的传播",
+        "free_to_paid_trigger": "想从「看别人玩」变成「自己拥有」只有购买一条路；开源仓库消解了「黑盒硬件」的信任顾虑。",
+        "operation_tactics_en": [
+          "Open-source the bits, charge for the atoms",
+          "Sell modules separately to manufacture repeat purchases",
+          "Run batch production so sell-outs manage demand and inventory"
+        ],
+        "affiliate_strategy_en": "No affiliate program; owners' build posts and mods are the main passive acquisition surface.",
+        "community_strategy_en": "GitHub and the community forum carry firmware, mods, and mutual help; open designs let community contributions flow straight back into the ecosystem.",
+        "retention_mechanism_en": "Modular upgrade paths, community belonging, and cross-line collecting drive repeat purchases; there is no subscription retention.",
+        "first_traffic_source_en": "Crowdfunding-era buzz and maker communities around the first kit",
+        "free_to_paid_trigger_en": "Going from watching builds to owning one has a single path — purchase — and the open repositories dissolve the black-box hardware distrust.",
+        "founder_brand_dependency": false
+      },
+      "replication_difficulty": "High"
+    },
+    {
       "id": "coasty",
       "slug": "coasty",
       "market": "Global",
@@ -5628,12 +6493,12 @@
       "updated_at": "2026-11-17T00:00:00.000Z",
       "launch_year": 2025,
       "publication": {
-        "key": "b006fa51a267480ddac2a3a9a4c996f3ef6ac36aa68c5ec7a0522a8b8f4fd1d1",
-        "publish_at": "2026-12-06T18:12:27.573Z",
-        "approved_at": "2026-12-06T18:12:27.572Z",
-        "content_hash": "655cdb39caf5033a7f1635c1702b65c92ddac54dbb080e855b25064cbf4381d3"
+        "key": "7f6cabf6a1f773942fd8de7ca945d83c4567c8fb3a9f8271291f74dd655f91bf",
+        "publish_at": "2026-12-14T01:19:39.046Z",
+        "approved_at": "2026-12-14T01:19:39.045Z",
+        "content_hash": "560fe8c91415a4c1c80103e4b05f0eb02adf3d4dd98d95a75ddc9997b4c76484"
       },
-      "reviewed_at": "2026-12-06T18:12:27.572Z",
+      "reviewed_at": "2026-12-14T01:19:39.045Z",
       "reviewed_by": "observation-refresher-auto",
       "website_url": "https://trycomp.ai/",
       "founder_name": "Lewis Carhart",
@@ -5656,7 +6521,7 @@
         ],
         "gross_margin_estimate": "Not disclosed; audit and pentest are bundled and labour costs are not public"
       },
-      "reviewed_hash": "655cdb39caf5033a7f1635c1702b65c92ddac54dbb080e855b25064cbf4381d3",
+      "reviewed_hash": "560fe8c91415a4c1c80103e4b05f0eb02adf3d4dd98d95a75ddc9997b4c76484",
       "evidence_level": "B",
       "display_locales": {
         "en": {
@@ -5742,6 +6607,13 @@
           "en": "Automated re-read of the TrustMRR profile (synced 2026-12-06T15:12Z): $1,065,596 revenue in the last 30 days, $22,496 MRR, 74 active subscriptions.",
           "zh": "TrustMRR 档案自动重读（同步于 2026-12-06T15:12Z）：近 30 日收入 $1,065,596、MRR $22,496、活跃订阅 74。",
           "date": "2026-12-06",
+          "kind": "provider_verified",
+          "source_url": "https://trustmrr.com/startup/comp-ai.md"
+        },
+        {
+          "en": "Automated re-read of the TrustMRR profile (synced 2026-12-13T15:12Z): $989,583 revenue in the last 30 days, $24,101 MRR, 78 active subscriptions.",
+          "zh": "TrustMRR 档案自动重读（同步于 2026-12-13T15:12Z）：近 30 日收入 $989,583、MRR $24,101、活跃订阅 78。",
+          "date": "2026-12-13",
           "kind": "provider_verified",
           "source_url": "https://trustmrr.com/startup/comp-ai.md"
         }
@@ -14810,6 +15682,277 @@
       "replication_difficulty": "High"
     },
     {
+      "id": "pirsch-analytics",
+      "slug": "pirsch-analytics",
+      "market": "Global",
+      "status": "published",
+      "sources": [
+        {
+          "id": "pirsch-pricing",
+          "url": "https://pirsch.io/pricing",
+          "notes": "Read first-hand 2026-12-07: Standard from $6/mo (10,000 monthly page views, up to 50 websites), Plus from $12/mo (best value), Enterprise custom; 30-day free trial without a card; annual billing discounted; volume steps scale with page views.",
+          "title": "Pirsch official pricing page",
+          "source_type": "official",
+          "collected_at": "2026-12-07T00:00:00.000Z",
+          "evidence_level": "B"
+        },
+        {
+          "id": "pirsch-home",
+          "url": "https://pirsch.io/",
+          "notes": "Cookieless, GDPR-oriented positioning; script and server-side integration.",
+          "title": "Pirsch official product page",
+          "source_type": "official",
+          "collected_at": "2026-12-07T00:00:00.000Z",
+          "evidence_level": "B"
+        },
+        {
+          "id": "pirsch-github",
+          "url": "https://github.com/pirsch-analytics/pirsch",
+          "notes": "Open-source SDK and integration libraries. Founders and revenue are not disclosed on reviewed pages, so neither is claimed.",
+          "title": "Pirsch open-source libraries (GitHub)",
+          "source_type": "official",
+          "collected_at": "2026-12-07T00:00:00.000Z",
+          "evidence_level": "B"
+        }
+      ],
+      "category": "Analytics",
+      "logo_url": "https://pirsch.io/favicon.ico",
+      "team_size": 0,
+      "created_at": "2026-12-07T00:00:00.000Z",
+      "summary_en": "Pirsch, launched around 2021, is a German privacy-friendly web analytics tool: cookieless, GDPR-oriented, with both script and server-side integration. The pricing page lists Standard from $6/month (10,000 monthly page views, up to 50 websites), Plus from $12/month (marked best value, with advanced features), and custom Enterprise; a 30-day no-card trial, annual discounts, and volume steps that scale with page views. Developer SDKs and integrations are open source on GitHub. A German company operates it; founders and revenue are not disclosed on the pricing page.",
+      "summary_zh": "Pirsch 是 2021 年前后上线的德国隐私友好型网站分析工具：无 Cookie、面向 GDPR 合规场景，提供脚本与服务端双接入。定价页公开：Standard $6/月起（每月 10,000 次页面浏览、最多 50 个网站）、Plus $12/月起（标注最划算，含高级功能）、Enterprise 定制；30 天免费试用无需信用卡，年付有折扣，额度随页面浏览量阶梯上调。开发侧 SDK 与集成库在 GitHub 开源。运营主体为德国公司，创始团队与营收均未在定价页披露。",
+      "updated_at": "2026-12-07T00:00:00.000Z",
+      "launch_year": 2021,
+      "publication": {
+        "key": "4e0dd6fbdfd3fc148c8793758fadf2555cfdb8ff56cbbc78aff9ad2156e3ff8d",
+        "publish_at": "2026-12-09T09:00:00.000Z",
+        "approved_at": "2026-12-07T07:12:49.834Z",
+        "content_hash": "0dd10f2e173cff494d15037914640dba45f676a1848ba8eeea2d9a3825c4456c"
+      },
+      "reviewed_at": "2026-12-07T07:12:49.834Z",
+      "reviewed_by": "session-review-2026-12-07",
+      "website_url": "https://pirsch.io/",
+      "founder_name": "Not disclosed",
+      "founder_type": "small team",
+      "last_updated": "2026-12-07T00:00:00.000Z",
+      "product_name": "Pirsch Analytics",
+      "product_type": "Privacy-friendly web analytics",
+      "revenue_model": {
+        "free_plan": false,
+        "paid_trigger": "无永久免费档：30 天试用后继续收数就要订阅。$6 的心理门槛极低，而页面浏览量随站点增长自动把客户推上更高额度阶梯。",
+        "revenue_type": "unknown",
+        "pricing_tiers": [
+          {
+            "name": "Standard",
+            "price": "$6",
+            "features": [
+              "From 10,000 monthly page views",
+              "Up to 50 websites",
+              "30-day free trial, no card required"
+            ],
+            "interval": "month"
+          },
+          {
+            "name": "Plus",
+            "price": "$12",
+            "features": [
+              "Marked best value",
+              "Higher page-view volume and advanced features",
+              "Annual discount available"
+            ],
+            "interval": "month"
+          },
+          {
+            "name": "Enterprise",
+            "price": "Contact sales",
+            "features": [
+              "Custom page-view volume",
+              "Unlimited websites",
+              "Custom terms"
+            ],
+            "interval": "custom"
+          }
+        ],
+        "revenue_range": "Not publicly disclosed",
+        "renewal_reason": "分析数据的连续性是产品价值本体——断订即断数；多站点都挂在同一订阅上，退订的影响面随站点数放大。",
+        "revenue_amount": 0,
+        "paid_trigger_en": "No permanent free tier: keeping the data flowing after the 30-day trial requires subscribing. The $6 threshold is minimal, and growing page views push customers up the volume steps automatically.",
+        "renewal_reason_en": "Continuity of the data is the product's core value, so cancelling means a gap in every chart, and with many sites on one subscription the blast radius of churn grows with the portfolio.",
+        "monetization_model": [
+          "Subscription",
+          "Pageview-volume tiers",
+          "Annual plans"
+        ],
+        "gross_margin_estimate": "Not disclosed"
+      },
+      "reviewed_hash": "0dd10f2e173cff494d15037914640dba45f676a1848ba8eeea2d9a3825c4456c",
+      "evidence_level": "C",
+      "display_locales": {
+        "en": {
+          "sources.pirsch-home.title": "Pirsch official product page",
+          "sources.pirsch-github.title": "Pirsch open-source libraries (GitHub)",
+          "sources.pirsch-pricing.title": "Pirsch official pricing page",
+          "market_analysis.demand_signals.0": "The pricing page lists two flat tiers plus custom enterprise, from $6",
+          "market_analysis.demand_signals.1": "The standard tier already includes 50 websites, aimed at multi-site owners",
+          "market_analysis.demand_signals.2": "Developer SDKs are open source, with a 30-day no-card trial",
+          "acquisition_operations.primary_channel": "Privacy-compliance search demand and developer word of mouth"
+        },
+        "zh": {
+          "founder_name": "官网未披露",
+          "sources.pirsch-home.title": "Pirsch 官网产品页",
+          "sources.pirsch-github.title": "Pirsch 开源代码库（GitHub）",
+          "sources.pirsch-pricing.title": "Pirsch 官方定价页",
+          "market_analysis.demand_signals.0": "定价页公开两档固定月费加企业定制，$6 起",
+          "market_analysis.demand_signals.1": "标准档即含 50 个网站额度，面向多站点站长",
+          "market_analysis.demand_signals.2": "开发侧 SDK 开源，30 天免费试用无需信用卡",
+          "revenue_model.monetization_model.1": "按页面浏览量分档",
+          "acquisition_operations.primary_channel": "隐私合规搜索需求与开发者口碑",
+          "revenue_model.pricing_tiers.0.features.0": "每月 10,000 次页面浏览起",
+          "revenue_model.pricing_tiers.0.features.1": "最多 50 个网站",
+          "revenue_model.pricing_tiers.0.features.2": "30 天免费试用（无需信用卡）",
+          "revenue_model.pricing_tiers.1.features.0": "标注最划算档位",
+          "revenue_model.pricing_tiers.1.features.1": "更高页面浏览额度与高级功能",
+          "revenue_model.pricing_tiers.1.features.2": "年付有折扣",
+          "revenue_model.pricing_tiers.2.features.0": "页面浏览量按需定制",
+          "revenue_model.pricing_tiers.2.features.1": "不限网站数",
+          "revenue_model.pricing_tiers.2.features.2": "定制条款"
+        }
+      },
+      "last_checked_at": "2026-12-07T00:00:00.000Z",
+      "market_analysis": {
+        "market_risk": "品类拥挤且开源自托管（Umami 等）免费可得；低单价要求规模化客户数；隐私法规若放松会削弱核心卖点。",
+        "alternatives": [
+          "Plausible Analytics",
+          "Fathom Analytics",
+          "Simple Analytics",
+          "Umami (self-hosted)",
+          "Google Analytics"
+        ],
+        "buyer_intent": "买家为「合规且省心的访问数据」付费：告别 Cookie 横幅与 GA 的合规灰区；多站点站长额外为「一份订阅管全部」付费。",
+        "market_stage": "Growth",
+        "timing_reason": "欧洲法院对 GA 的连续否定判决让「GDPR 合规分析」从偏好变成采购要求；品类被先行者教育完毕，后进者只需差异化切位。",
+        "demand_signals": [
+          "The pricing page lists two flat tiers plus custom enterprise, from $6",
+          "The standard tier already includes 50 websites, aimed at multi-site owners",
+          "Developer SDKs are open source, with a 30-day no-card trial"
+        ],
+        "market_risk_en": "The category is crowded with free self-hosted options like Umami, low prices demand customer volume, and any loosening of privacy rules would dull the core pitch.",
+        "buyer_intent_en": "Buyers pay for compliant, low-friction traffic data, escaping cookie banners and Google Analytics' legal gray zone, and multi-site owners additionally pay for one subscription covering everything.",
+        "differentiation": "同类中起步价最低之一且单订阅 50 站；服务端接入能力面向无前端脚本场景（API、重定向服务）——这些是按站计费的竞品结构性让出的客群。",
+        "market_category": "Web Analytics",
+        "timing_reason_en": "European court rulings against Google Analytics turned GDPR-compliant analytics from preference into procurement requirement, and with the category educated by first movers, a latecomer only needs a differentiated angle.",
+        "competitor_density": "High",
+        "differentiation_en": "One of the category's lowest entry prices with 50 sites per subscription, plus server-side ingestion for scriptless scenarios like APIs and redirects, a segment per-site-priced rivals structurally concede.",
+        "localization_opportunity": "德语区合规背书是其本土优势；其他司法辖区（如中国网安法环境）的合规分析同样是空位，但要求本地基础设施与法务投入。",
+        "localization_opportunity_en": "German-market compliance credibility is its home advantage; other jurisdictions' compliance-first analytics remain open but demand local infrastructure and legal investment."
+      },
+      "product_breakdown": {
+        "core_job": "在不碰 Cookie 与个人数据的前提下，告诉站长每个站有多少人来、从哪来、看了什么。",
+        "data_moat": "无跨客户数据壁垒；聚合统计的价值在客户自己手里。",
+        "aha_moment": "把攒了多年的七八个小站全部挂进同一个面板，第一次在一页里看全自己的「资产组合」流量。",
+        "onboarding": "注册试用 → 加站点获取脚本或 API 密钥 → 数据即时出现在面板 → 继续挂其余站点。",
+        "core_job_en": "Tell site owners how many visitors each site gets, where they come from, and what they view, without touching cookies or personal data.",
+        "data_moat_en": "No cross-customer data moat; the aggregate value sits with each customer.",
+        "product_risk": "流量计数的基础设施成本随免费试用与低价客户增长；竞品价格战常态化；广告拦截器对统计脚本的误伤持续存在。",
+        "aha_moment_en": "Attaching the seven or eight small sites accumulated over years into one dashboard and seeing the whole portfolio's traffic on a single page for the first time.",
+        "onboarding_en": "Start the trial, add a site to get the script or API key, watch data appear instantly, then keep attaching the rest.",
+        "paid_features": [
+          "更高月浏览量额度",
+          "高级功能（Plus 档）",
+          "企业定制额度"
+        ],
+        "product_risk_en": "Counting infrastructure costs scale with trials and low-price customers, price wars are the category norm, and ad blockers keep collaterally hitting analytics scripts.",
+        "usage_frequency": "daily",
+        "workflow_lockin": "锁定主要来自历史数据与多站点集中管理的便利；脚本本身可随时替换。",
+        "paid_features_en": [
+          "Higher monthly page-view volume",
+          "Advanced features on Plus",
+          "Custom enterprise volume"
+        ],
+        "must_have_features": [
+          "无 Cookie 统计脚本",
+          "多站点统一面板",
+          "来源与页面报表",
+          "目标与转化事件",
+          "服务端接入 API"
+        ],
+        "workflow_lockin_en": "Lock-in comes mainly from history and the convenience of centralized multi-site management; the script itself is trivially replaceable.",
+        "must_have_features_en": [
+          "A cookieless tracking script",
+          "A unified multi-site dashboard",
+          "Referrer and page reports",
+          "Goals and conversion events",
+          "A server-side ingestion API"
+        ]
+      },
+      "reusable_patterns": {
+        "best_for": "有基础设施成本意识、面向开发者与站长群体、能接受低客单价走量的小团队。",
+        "best_for_en": "Small teams with infrastructure-cost discipline, selling to developers and site owners, comfortable with low prices at volume.",
+        "mvp_version": "无 Cookie 计数脚本 + 单面板多站点 + 按总浏览量两档订阅；服务端接入后置。",
+        "pattern_name": "在已验证品类里按「被计费结构抛弃的人群」切位",
+        "risk_warning": "低价品类里竞品随时跟进同款计费；利润依赖规模，营销停滞即增长停滞；合规卖点受法规变化的外生风险影响。",
+        "what_to_copy": "进入已验证品类时，先画出现有计费结构「结构性放弃」的人群再定价；30 天无卡试用对低价订阅是几乎无成本的转化器。",
+        "why_it_works": "先行者验证了付费意愿并定下按站计费的惯例，这自动制造了多站点人群的价格痛点；后进者不用教育市场，只需把计费轴换成总量就能接走这批人。",
+        "mvp_version_en": "A cookieless counting script, one multi-site dashboard, two volume-based tiers; server-side ingestion comes later.",
+        "pattern_name_en": "Enter a validated category through the segment its billing structures abandon",
+        "risk_warning_en": "Rivals can copy the billing axis overnight in a low-price category, profit depends on scale so stalled marketing stalls growth, and the compliance pitch carries exogenous regulatory risk.",
+        "what_to_copy_en": "Before pricing in a validated category, map whom the incumbent billing structurally abandons; and a 30-day no-card trial is a nearly free converter for low-price subscriptions.",
+        "why_it_works_en": "First movers proved willingness to pay and normalized per-site billing, automatically creating a price pain for multi-site owners; a latecomer educates nobody and simply swaps the axis to total volume to collect them.",
+        "what_not_to_copy": "不要在没算清计数基础设施成本前承诺超低价+大额度——分析是写入密集型业务；也不要把「隐私合规」当万能卖点，它只对特定司法辖区的买家构成采购要求。",
+        "suggested_channel": "「GA 替代」与合规关键词 + 开发者社区与隐私工具推荐清单。",
+        "suggested_pricing": "$5–9 起步含万级浏览量与数十站点，额度阶梯上调；年付八折左右。",
+        "what_not_to_copy_en": "Do not promise rock-bottom prices with generous volume before modeling write-heavy counting costs, and do not treat privacy compliance as a universal pitch, since it is a procurement requirement only in certain jurisdictions.",
+        "suggested_channel_en": "GA-alternative and compliance keywords plus developer communities and privacy-tool recommendation lists.",
+        "suggested_pricing_en": "A $5-9 entry with five-figure page views and dozens of sites, stepped volume upgrades, roughly 20% off annually."
+      },
+      "one_line_insight_en": "Pirsch attacks the multi-site niche inside the privacy-analytics category that Plausible and Fathom already validated: a $6/month entry tier includes 50 websites, billing on total page views rather than per site, so an indie with a drawer full of small sites covers everything with one subscription.",
+      "one_line_insight_zh": "Pirsch 在已被 Plausible/Fathom 验证过的隐私分析品类里打「多站点站长」缝隙：$6/月的起步价带 50 个网站额度——按页面浏览量总量而非站点数计费，让手里攒着一堆小站的独立开发者用一份订阅覆盖全部资产。",
+      "acquisition_operations": {
+        "seo_strategy": "吃「Google Analytics 替代」与合规类关键词的长尾；文档覆盖各框架接入词。",
+        "content_format": [
+          "Technical blog posts",
+          "Framework integration docs",
+          "Comparison pages",
+          "Changelogs"
+        ],
+        "conversion_path": "合规搜索或社区推荐进入 → 30 天无卡试用 → 挂上多个站点 → 试用结束订阅 Standard → 浏览量增长推上更高额度或 Plus。",
+        "primary_channel": "Privacy-compliance search demand and developer word of mouth",
+        "seo_strategy_en": "Rides the long tail of Google-Analytics-alternative and compliance keywords, with docs covering per-framework integration terms.",
+        "social_strategy": "以产品与技术博客为主，无强创始人人设运营。",
+        "operation_tactics": [
+          "用总量计费吃下按站计费竞品让出的多站点人群",
+          "极低起步价消解订阅决策摩擦",
+          "服务端接入覆盖无脚本场景"
+        ],
+        "affiliate_strategy": "无显著公开联盟计划。",
+        "community_strategy": "开源 SDK 与集成库把开发者纳入贡献生态；隐私社区的推荐名单是重要流量来源。",
+        "conversion_path_en": "Arrive via compliance search or community recommendation -> 30-day no-card trial -> attach several sites -> subscribe to Standard at trial's end -> growing page views push volume steps or Plus.",
+        "publishing_cadence": "Steady product-led publishing",
+        "secondary_channels": [
+          "GA-alternative comparison keywords",
+          "Open-source SDK ecosystem",
+          "Directory listings",
+          "Technical blog"
+        ],
+        "social_strategy_en": "Led by product and technical blogging rather than a strong founder persona.",
+        "retention_mechanism": "历史数据连续性 + 多站点集中管理 + 已接入的服务端埋点共同构成退出成本。",
+        "first_traffic_source": "隐私分析对比内容与开发者社区推荐",
+        "free_to_paid_trigger": "试用期结束数据停收是唯一闸门——对已经看惯仪表盘的站长，$6 的决策几乎无摩擦。",
+        "operation_tactics_en": [
+          "Win the multi-site segment per-site pricing concedes with volume billing",
+          "Dissolve decision friction with a rock-bottom entry price",
+          "Cover scriptless scenarios with server-side ingestion"
+        ],
+        "affiliate_strategy_en": "No significant public affiliate program.",
+        "community_strategy_en": "Open-source SDKs pull developers into a contribution ecosystem, and privacy-community recommendation lists are a major traffic source.",
+        "retention_mechanism_en": "Historical continuity, centralized multi-site management, and wired-in server-side tracking together form the exit cost.",
+        "first_traffic_source_en": "Privacy-analytics comparison content and developer-community recommendations",
+        "free_to_paid_trigger_en": "Data stopping at trial's end is the single gate, and for an owner already hooked on the dashboard, a $6 decision is nearly frictionless.",
+        "founder_brand_dependency": false
+      },
+      "replication_difficulty": "Medium"
+    },
+    {
       "id": "plausible-analytics",
       "slug": "plausible-analytics",
       "market": "Global",
@@ -15572,12 +16715,12 @@
       "updated_at": "2026-11-17T00:00:00.000Z",
       "launch_year": 2024,
       "publication": {
-        "key": "cca41ba65350f9dbc5e08e6197c77c15093eecb02dfddbafc62f42a6c8b16447",
-        "publish_at": "2026-12-06T18:12:27.731Z",
-        "approved_at": "2026-12-06T18:12:27.730Z",
-        "content_hash": "9aa6562c0e8e4d3dcc9f7bda777fb548d83c82716d121d19c57eb0cb83380577"
+        "key": "be66a65acc37f47d4c595550a9cff0e1fdae5293086bf5b43c5703e30bbca8fb",
+        "publish_at": "2026-12-14T01:19:39.192Z",
+        "approved_at": "2026-12-14T01:19:39.191Z",
+        "content_hash": "4f782e1a8a2be95520ab61c73fbef66d8b4c2afdfa43d5d6adfda73c0da5d39a"
       },
-      "reviewed_at": "2026-12-06T18:12:27.730Z",
+      "reviewed_at": "2026-12-14T01:19:39.191Z",
       "reviewed_by": "observation-refresher-auto",
       "website_url": "https://postiz.com/",
       "founder_name": "Nevo David",
@@ -15635,7 +16778,7 @@
         ],
         "gross_margin_estimate": "Not disclosed; social-platform API and AI inference costs for the hosted edition are not public"
       },
-      "reviewed_hash": "9aa6562c0e8e4d3dcc9f7bda777fb548d83c82716d121d19c57eb0cb83380577",
+      "reviewed_hash": "4f782e1a8a2be95520ab61c73fbef66d8b4c2afdfa43d5d6adfda73c0da5d39a",
       "evidence_level": "B",
       "display_locales": {
         "en": {
@@ -15748,6 +16891,13 @@
           "en": "Automated re-read of the TrustMRR profile (synced 2026-12-06T14:21Z): $572,912 revenue in the last 30 days, $516,059 MRR, 15,150 active subscriptions.",
           "zh": "TrustMRR 档案自动重读（同步于 2026-12-06T14:21Z）：近 30 日收入 $572,912、MRR $516,059、活跃订阅 15,150。",
           "date": "2026-12-06",
+          "kind": "provider_verified",
+          "source_url": "https://trustmrr.com/startup/postiz.md"
+        },
+        {
+          "en": "Automated re-read of the TrustMRR profile (synced 2026-12-13T14:21Z): $595,929 revenue in the last 30 days, $544,662 MRR, 15,948 active subscriptions.",
+          "zh": "TrustMRR 档案自动重读（同步于 2026-12-13T14:21Z）：近 30 日收入 $595,929、MRR $544,662、活跃订阅 15,948。",
+          "date": "2026-12-13",
           "kind": "provider_verified",
           "source_url": "https://trustmrr.com/startup/postiz.md"
         }
@@ -21959,7 +23109,7 @@
       "created_at": "2026-07-07T12:00:00.000Z",
       "summary_en": "TrustMRR is a verified startup MRR database and acquisition marketplace connected via read-only Stripe and Paddle API endpoints. By eliminating self-reported metric fraud, all listed startups feature real-time physical audit data. It leverages 'absolute revenue integrity' to secure premium buyer and seller placements, monetizing deal matches.",
       "summary_zh": "TrustMRR 是一款基于真实支付数据流（Stripe、Paddle 等）进行实时在线验证的初创企业 MRR 数据库及并购交易平台。用户无需信任创始人的口头描述，所有上榜和挂牌交易的项目的财务报表都经过了只读 API 的物理校验。该产品成功地将‘收入真实性’作为最强的信任溢价，吸引了大量高净值买家与卖家的入驻。",
-      "updated_at": "2026-12-06T18:12:27.853Z",
+      "updated_at": "2026-12-14T01:19:39.305Z",
       "launch_year": 2023,
       "website_url": "https://www.trustmrr.com",
       "founder_name": "Daniel Vassallo",
@@ -22255,6 +23405,13 @@
           "en": "Automated re-read of the TrustMRR profile (synced 2026-12-06T14:33Z): $36,419 revenue in the last 30 days, $13,491 MRR, 9 active subscriptions.",
           "zh": "TrustMRR 档案自动重读（同步于 2026-12-06T14:33Z）：近 30 日收入 $36,419、MRR $13,491、活跃订阅 9。",
           "date": "2026-12-06",
+          "kind": "provider_verified",
+          "source_url": "https://trustmrr.com/startup/trustmrr.md"
+        },
+        {
+          "en": "Automated re-read of the TrustMRR profile (synced 2026-12-13T20:34Z): $40,736 revenue in the last 30 days, $16,489 MRR, 11 active subscriptions.",
+          "zh": "TrustMRR 档案自动重读（同步于 2026-12-13T20:34Z）：近 30 日收入 $40,736、MRR $16,489、活跃订阅 11。",
+          "date": "2026-12-13",
           "kind": "provider_verified",
           "source_url": "https://trustmrr.com/startup/trustmrr.md"
         }
@@ -23146,8 +24303,9 @@
         {
           "id": "src-cand_hn_49095143-1",
           "url": "https://vimgolf.ai/",
+          "notes": "Re-checked 2026-12-11: subscription replaced by $10 one-time lifetime (see observation log).",
           "title": "Vimgolf.ai Official Landing Page",
-          "collected_at": "2026-08-06T00:00:00.000Z",
+          "collected_at": "2026-12-11T00:00:00.000Z",
           "evidence_level": "Unknown"
         }
       ],
@@ -23157,29 +24315,47 @@
       "created_at": "2026-08-06T07:38:34.364Z",
       "summary_en": "Vimgolf.ai is a website that helps users learn Vim through interactive levels. The crawled content is minimal, only showing a JavaScript requirement, with no pricing, features, or company details. Thus, its business model and specifics are unknown.",
       "summary_zh": "Vimgolf.ai 是一个通过交互式关卡帮助用户学习 Vim 的网站。页面内容极少，仅显示需要启用 JavaScript，未提供任何定价、功能或公司信息。因此，其商业模式和具体数据未知。",
-      "updated_at": "2026-10-14T05:44:07.448Z",
+      "updated_at": "2026-12-11T00:00:00.000Z",
       "launch_year": 0,
+      "publication": {
+        "key": "ab2b3b794bbb65f9c770f02d53ea3d64687273ae7d014e9a20f8f0a6c4cd4380",
+        "publish_at": "2026-12-11T07:25:45.929Z",
+        "approved_at": "2026-12-11T07:25:45.928Z",
+        "content_hash": "c40217aaef9e6f8248f4ea21d8541cf0d4b3295ff9ea9f4abe964402cab036f2"
+      },
+      "reviewed_at": "2026-12-11T07:25:45.928Z",
+      "reviewed_by": "session-review-2026-12-11",
       "website_url": "https://vimgolf.ai/",
       "founder_name": "",
       "founder_type": "",
+      "last_updated": "2026-12-11T00:00:00.000Z",
       "product_name": "Vimgolf.ai",
       "product_type": "SaaS",
       "revenue_model": {
-        "free_plan": false,
+        "free_plan": true,
         "paid_trigger": "未知",
         "revenue_type": "unknown",
         "pricing_tiers": [
           {
             "name": "Free",
-            "price": "0",
-            "features": [],
+            "price": "$0",
+            "features": [
+              "First 4 skills playable with no account",
+              "A free account unlocks the 15-skill basics zone",
+              "Vimbot races, leaderboards, weekly challenges"
+            ],
             "interval": "month"
           },
           {
             "name": "Premium",
-            "price": "25",
-            "features": [],
-            "interval": "month"
+            "price": "$10",
+            "features": [
+              "One-time payment, lifetime access",
+              "All 72 skills and 216 levels",
+              "Every player's solve on every leaderboard",
+              "No subscription, nothing renews"
+            ],
+            "interval": "one-time"
           }
         ],
         "revenue_range": "unknown",
@@ -23187,9 +24363,13 @@
         "revenue_amount": 0,
         "paid_trigger_en": "unknown",
         "renewal_reason_en": "",
-        "monetization_model": [],
+        "monetization_model": [
+          "Freemium",
+          "One-time"
+        ],
         "gross_margin_estimate": ""
       },
+      "reviewed_hash": "c40217aaef9e6f8248f4ea21d8541cf0d4b3295ff9ea9f4abe964402cab036f2",
       "evidence_level": "Unknown",
       "search_profile": {
         "llms_txt": true,
@@ -23230,7 +24410,16 @@
       "display_locales": {
         "en": {},
         "zh": {
-          "sources.src-cand_hn_49095143-1.title": "Vimgolf.ai 官方落地页"
+          "revenue_model.monetization_model.0": "免费增值",
+          "revenue_model.monetization_model.1": "一次性买断",
+          "sources.src-cand_hn_49095143-1.title": "Vimgolf.ai 官方落地页",
+          "revenue_model.pricing_tiers.0.features.0": "前 4 个技能无需账号即可玩",
+          "revenue_model.pricing_tiers.0.features.1": "免费账号解锁基础区全部 15 个技能",
+          "revenue_model.pricing_tiers.0.features.2": "Vimbot 对战、排行榜与每周挑战",
+          "revenue_model.pricing_tiers.1.features.0": "一次性付费，终身访问",
+          "revenue_model.pricing_tiers.1.features.1": "全部 72 个技能与 216 个关卡",
+          "revenue_model.pricing_tiers.1.features.2": "查看每个玩家在每个排行榜的解法",
+          "revenue_model.pricing_tiers.1.features.3": "无订阅，无任何续费"
         }
       },
       "keyword_profile": {
@@ -23238,6 +24427,7 @@
         "signals": [],
         "observed_at": "2026-11-09T05:43:11.638Z"
       },
+      "last_checked_at": "2026-12-11T00:00:00.000Z",
       "market_analysis": {
         "market_risk": "Vim 学习市场可能较小，且存在许多免费资源。",
         "alternatives": [],
@@ -23255,6 +24445,15 @@
         "localization_opportunity": "",
         "localization_opportunity_en": ""
       },
+      "observation_log": [
+        {
+          "en": "Pricing-model change observed first-hand (caught by the pricing-drift detector's first run): the former Premium $25/month subscription is gone, replaced by a $10 one-time lifetime purchase (official FAQ: \"There is no subscription and nothing renews\"); the free layer expanded to 4 skills with no account plus a 15-skill basics zone on a free account. A shift from subscription to one-time purchase — a business-model change, not a mere price cut.",
+          "zh": "定价模式改变实测（定价漂移检测器首跑捕获）：原「Premium $25/月订阅」已不存在，现为 Premium $10 一次性买断（终身、官方 FAQ 原文「There is no subscription and nothing renews」）；免费层扩为前 4 技能免账号 + 免费账号解锁 15 技能基础区。从订阅制改为买断制是商业模式级变化，非单纯降价。",
+          "date": "2026-12-11",
+          "kind": "observed",
+          "source_url": "https://vimgolf.ai/"
+        }
+      ],
       "product_breakdown": {
         "core_job": "帮助用户通过实践学习 Vim 编辑器。",
         "data_moat": "",
@@ -23708,6 +24907,256 @@
         "retention_mechanism_en": "",
         "first_traffic_source_en": "",
         "free_to_paid_trigger_en": "The free open-source edition is AGPL-3.0 for personal use; the paywall sits on commercial licensing and pro workflows: the closed-source Pro build grants a Commercial License, 3 devices per seat, remote devices, early access and upcoming features.",
+        "founder_brand_dependency": false
+      },
+      "replication_difficulty": "High"
+    },
+    {
+      "id": "zsa",
+      "slug": "zsa",
+      "market": "Global",
+      "status": "published",
+      "sources": [
+        {
+          "id": "zsa-moonlander",
+          "url": "https://www.zsa.io/moonlander",
+          "notes": "Read first-hand 2026-12-09: single price $365, one-time purchase.",
+          "title": "ZSA Moonlander product and pricing page",
+          "source_type": "official",
+          "collected_at": "2026-12-09T00:00:00.000Z",
+          "evidence_level": "B"
+        },
+        {
+          "id": "zsa-voyager",
+          "url": "https://www.zsa.io/voyager",
+          "notes": "Read first-hand 2026-12-09: single price $365, one-time purchase.",
+          "title": "ZSA Voyager product and pricing page",
+          "source_type": "official",
+          "collected_at": "2026-12-09T00:00:00.000Z",
+          "evidence_level": "B"
+        },
+        {
+          "id": "zsa-about",
+          "url": "https://www.zsa.io/about",
+          "notes": "Observed first-hand: hundreds of user interviews maintained as site content; The Ergo monthly newsletter with a new-subscriber discount. Founder identity, team size, and revenue are not disclosed on reviewed pages, so none are claimed.",
+          "title": "ZSA official site (interview library and newsletter mechanics)",
+          "source_type": "official",
+          "collected_at": "2026-12-09T00:00:00.000Z",
+          "evidence_level": "B"
+        }
+      ],
+      "category": "Hardware",
+      "logo_url": "https://www.zsa.io/favicon.ico",
+      "team_size": 0,
+      "created_at": "2026-12-09T00:00:00.000Z",
+      "summary_en": "ZSA is a small-team hardware company selling ergonomic split mechanical keyboards, starting around 2015 with the ErgoDox EZ. Two models are currently on sale: the Moonlander and the low-profile Voyager, both read first-hand at a single one-time price of $365 with no other tiers. The companion key-configuration software is free. The site maintains hundreds of real-user interviews across professions and runs The Ergo, a year-round monthly newsletter with a discount hook for new subscribers — content assets are its main acquisition surface. Team size and revenue are not publicly disclosed.",
+      "summary_zh": "ZSA 是销售人体工学分体机械键盘的小团队硬件公司，自 2015 年前后以 ErgoDox EZ 起家。当前在售两款：Moonlander 与低矮轴的 Voyager，官网实测均为 $365 一次性买断，无其他价位档。配套的按键配置软件免费提供。官网维护数百篇真实用户访谈（各行业键盘使用者），并常年运营月刊 The Ergo（新订阅者有折扣钩子）——内容资产是其主要获客面。团队规模与营收未公开披露。",
+      "updated_at": "2026-12-09T00:00:00.000Z",
+      "launch_year": 2015,
+      "publication": {
+        "key": "b59552f26e4c56ad93c52e03eecebf7a6abebaf78217817deb1a464efcf97954",
+        "publish_at": "2026-12-12T09:00:00.000Z",
+        "approved_at": "2026-12-09T04:22:38.021Z",
+        "content_hash": "19048f0b0173458aba94027db94e64bc2cbbdf01f77c34e5ea6bf169f6ae6dc9"
+      },
+      "reviewed_at": "2026-12-09T04:22:38.021Z",
+      "reviewed_by": "session-review-2026-12-09",
+      "website_url": "https://www.zsa.io/",
+      "founder_name": "Not disclosed",
+      "founder_type": "small team",
+      "last_updated": "2026-12-09T00:00:00.000Z",
+      "product_name": "ZSA",
+      "product_type": "Ergonomic split mechanical keyboards",
+      "revenue_model": {
+        "free_plan": false,
+        "paid_trigger": "买家通常带着具体的痛进来——手腕酸痛、腱鞘问题或打字姿势焦虑；$365 的决策对标的不是另一把键盘，而是理疗与职业寿命。",
+        "revenue_type": "unknown",
+        "pricing_tiers": [
+          {
+            "name": "Moonlander",
+            "price": "$365",
+            "features": [
+              "Split ergonomic mechanical keyboard",
+              "One-time purchase, companion configuration software free"
+            ],
+            "interval": "one-time"
+          },
+          {
+            "name": "Voyager",
+            "price": "$365",
+            "features": [
+              "Low-profile split ergonomic keyboard",
+              "One-time purchase, companion configuration software free"
+            ],
+            "interval": "one-time"
+          }
+        ],
+        "revenue_range": "Not publicly disclosed",
+        "renewal_reason": "买断制无续费；复购来自第二工位/便携场景（两款互补）与向同事朋友的口碑推荐——高客单价下，推荐本身就是复购的替代形态。",
+        "revenue_amount": 0,
+        "paid_trigger_en": "Buyers usually arrive with a concrete pain — sore wrists, RSI, posture anxiety; the $365 decision is benchmarked against physiotherapy and career longevity, not against another keyboard.",
+        "renewal_reason_en": "No renewals in a one-time model; repeat revenue comes from second-desk and travel setups (the two models complement each other) and from referrals to colleagues — at this price point, word of mouth substitutes for repurchase.",
+        "monetization_model": [
+          "One-time",
+          "Premium single-price hardware"
+        ],
+        "gross_margin_estimate": "Not disclosed"
+      },
+      "reviewed_hash": "19048f0b0173458aba94027db94e64bc2cbbdf01f77c34e5ea6bf169f6ae6dc9",
+      "evidence_level": "C",
+      "display_locales": {
+        "en": {
+          "sources.zsa-about.title": "ZSA official site (interview library and newsletter mechanics)",
+          "sources.zsa-voyager.title": "ZSA Voyager product and pricing page",
+          "sources.zsa-moonlander.title": "ZSA Moonlander product and pricing page",
+          "market_analysis.demand_signals.0": "Both keyboards on sale carry a single $365 price (read first-hand on the site)",
+          "market_analysis.demand_signals.1": "The site maintains hundreds of real-user interviews as a standing content asset",
+          "market_analysis.demand_signals.2": "The Ergo monthly newsletter runs year-round with a discount hook for new subscribers",
+          "acquisition_operations.primary_channel": "Owned content assets (a user-interview library and a monthly newsletter) plus keyboard-community word of mouth"
+        },
+        "zh": {
+          "founder_name": "官网未披露",
+          "sources.zsa-about.title": "ZSA 官网（访谈库与月刊机制）",
+          "sources.zsa-voyager.title": "ZSA Voyager 产品与价格页",
+          "sources.zsa-moonlander.title": "ZSA Moonlander 产品与价格页",
+          "market_analysis.demand_signals.0": "两款在售键盘均为 $365 单一定价（官网实测）",
+          "market_analysis.demand_signals.1": "官网维护数百篇真实用户访谈作为常设内容资产",
+          "market_analysis.demand_signals.2": "月刊 The Ergo 常年运营并用于新订阅转化（带折扣钩子）",
+          "revenue_model.monetization_model.0": "一次性买断",
+          "revenue_model.monetization_model.1": "高单价精品硬件",
+          "acquisition_operations.primary_channel": "自有内容资产（用户访谈库与月刊）与键盘社区口碑",
+          "revenue_model.pricing_tiers.0.features.0": "分体式人体工学机械键盘",
+          "revenue_model.pricing_tiers.0.features.1": "一次性买断，配套配置软件免费",
+          "revenue_model.pricing_tiers.1.features.0": "低矮分体式人体工学键盘",
+          "revenue_model.pricing_tiers.1.features.1": "一次性买断，配套配置软件免费"
+        }
+      },
+      "last_checked_at": "2026-12-09T00:00:00.000Z",
+      "market_analysis": {
+        "market_risk": "高单价依赖购买力坚挺的买家群，经济收缩期首当其冲；量产品牌推出廉价分体款会压缩「入门即 $365」的叙事空间。",
+        "alternatives": [
+          "Keychron and commodity mechanicals",
+          "Kinesis Advantage",
+          "Glove80",
+          "DIY split keyboard kits",
+          "Doing nothing until it hurts"
+        ],
+        "buyer_intent": "买家为健康与职业可持续性付费：程序员、作家、译者等以打字为生的人，把键盘视为工作工具链里最后一个被忽视的健康环节。",
+        "market_stage": "Mature",
+        "timing_reason": "远程办公常态化放大了居家工效学投入；分体键盘从极客小众走向「知识工作者健康装备」的心智位。",
+        "demand_signals": [
+          "Both keyboards on sale carry a single $365 price (read first-hand on the site)",
+          "The site maintains hundreds of real-user interviews as a standing content asset",
+          "The Ergo monthly newsletter runs year-round with a discount hook for new subscribers"
+        ],
+        "market_risk_en": "The premium price leans on buyers with strong purchasing power and suffers first in downturns, and commodity brands shipping cheap splits would squeeze the only-$365 narrative.",
+        "buyer_intent_en": "Buyers pay for health and career sustainability: programmers, writers, and translators who type for a living treat the keyboard as the last neglected health link in their toolchain.",
+        "differentiation": "单一高价位 + 免费配置软件 + 访谈内容库的组合：不靠规格表竞争，靠「谁在用、用了之后工作如何变化」的叙事竞争。",
+        "market_category": "Ergonomic Hardware / Mechanical Keyboards",
+        "timing_reason_en": "Normalized remote work amplified home-ergonomics spending, moving split keyboards from geek niche toward health gear for knowledge workers.",
+        "competitor_density": "Medium",
+        "differentiation_en": "The combination of one premium price, free configuration software, and an interview library: it competes on who uses it and how their work changed, not on spec sheets.",
+        "localization_opportunity": "非英语配列与本地化按键引导（如中文输入法场景的拇指键设计）鲜有玩家认真做，但单市场模具成本要求先验证需求。",
+        "localization_opportunity_en": "Non-English layouts and locale-aware key guidance (thumb-key design for CJK input, say) are rarely done seriously, though per-market tooling costs demand validation first."
+      },
+      "product_breakdown": {
+        "core_job": "让以打字为生的人用更健康的姿势工作，并把个人化的按键布局变成随身资产。",
+        "data_moat": "无数据壁垒；访谈内容库与品牌叙事是实际壁垒。",
+        "aha_moment": "第一次把常用符号配到拇指键、一周后手腕酸痛明显减轻——布局是自己的，疼痛不是。",
+        "onboarding": "下单到货 → 在线配置器定制布局并刷写 → 经历一至两周的重学曲线 → 布局随云端配置随处同步。",
+        "core_job_en": "Let people who type for a living work in a healthier posture, and turn a personalized key layout into a portable asset.",
+        "data_moat_en": "No data moat; the interview library and brand narrative are the real barriers.",
+        "product_risk": "单一品类单一价位意味着需求波动无缓冲；模具与库存前置资金高；配置软件的持续维护是买断制里的隐性长期成本。",
+        "aha_moment_en": "Mapping your most-used symbols to thumb keys and feeling the wrist ache fade within a week: the layout is yours, the pain no longer is.",
+        "onboarding_en": "Order and receive, customize and flash a layout in the online configurator, push through a one-to-two-week relearning curve, then carry the layout anywhere via the cloud config.",
+        "paid_features": [
+          "键盘本体",
+          "配件（腕托、行李箱式保护壳等）"
+        ],
+        "product_risk_en": "One category at one price leaves no buffer against demand swings, tooling and inventory are capital-heavy up front, and maintaining the free configurator is the hidden perpetual cost inside a one-time model.",
+        "usage_frequency": "daily",
+        "workflow_lockin": "最强锁定是肌肉记忆：重学成本让换回普通键盘比换走更贵；配置生态加固这一层。",
+        "paid_features_en": [
+          "The keyboards themselves",
+          "Accessories (wrist rests, travel cases)"
+        ],
+        "must_have_features": [
+          "分体与可调倾角的人体工学结构",
+          "图形化按键配置软件",
+          "多层布局与宏",
+          "开源固件兼容"
+        ],
+        "workflow_lockin_en": "The strongest lock-in is muscle memory: the relearning cost makes going back pricier than staying, and the configuration ecosystem hardens that layer.",
+        "must_have_features_en": [
+          "Split, tentable ergonomic structure",
+          "A graphical key-configuration tool",
+          "Layers and macros",
+          "Open-firmware compatibility"
+        ]
+      },
+      "reusable_patterns": {
+        "best_for": "深耕某个「工具即健康」品类、能长期生产编辑级内容、有硬件供应链经验的小团队。",
+        "best_for_en": "Small teams deep in a tool-as-health category, able to produce editorial-grade content for years, with hardware supply-chain experience.",
+        "mvp_version": "先做访谈内容库与配置软件原型验证人群与叙事，再以现有开源键盘设计的小批量量产切入硬件。",
+        "pattern_name": "单一高价位 + 免费软件护城河 + 客户访谈做常设获客资产",
+        "risk_warning": "高价位叙事一旦被一次大规模品控事故击穿很难重建；买断制现金流依赖持续新客，获客资产停更即增长停滞。",
+        "what_to_copy": "把客户故事做成结构化、可检索的常设内容资产而不是零散推文；在高客单价品类里考虑单一价位的定价勇气；用免费配套软件给买断制产品一个持续触点。",
+        "why_it_works": "拒绝价格阶梯反而简化了购买决策（没有「等打折」与「选低配」的犹豫）；免费配置软件把硬件差异化变成持续更新的体验差异化；访谈库让社会证明规模化——每个满意客户都是一篇可检索的落地页。",
+        "mvp_version_en": "Validate the audience and narrative with the interview library and a configurator prototype first, then enter hardware with a small production run of an existing open keyboard design.",
+        "pattern_name_en": "One premium price, a free-software moat, and customer interviews as a standing acquisition asset",
+        "risk_warning_en": "A premium narrative broken by one large QC incident is hard to rebuild, and one-time cash flow depends on a steady stream of new buyers — stop feeding the acquisition asset and growth stalls.",
+        "what_to_copy_en": "Build customer stories into a structured, indexable standing asset rather than scattered posts; consider single-price courage in premium categories; give one-time products a standing touchpoint through free companion software.",
+        "why_it_works_en": "Refusing a price ladder simplifies the decision (no waiting-for-a-sale, no trim-level dithering); the free configurator turns hardware differentiation into continuously updated experience differentiation; and the interview library scales social proof — every happy customer becomes an indexable landing page.",
+        "what_not_to_copy": "不要在没有真实差异化（工效学结构、固件生态）时照搬 $365 定价——单一高价只有在产品撑得起叙事时成立；也不要低估免费软件的永久维护义务。",
+        "suggested_channel": "职业 × 痛点的访谈长尾 + 社区口碑 + 月刊。",
+        "suggested_pricing": "单一价位定在品类均价的 3–5 倍并配免费软件；不设折扣阶梯，新订阅折扣做唯一钩子。",
+        "what_not_to_copy_en": "Do not copy the $365 price without real differentiation (ergonomic structure, firmware ecosystem) — a single premium price only holds when the product carries the narrative; and do not underestimate the perpetual duty of maintaining the free software.",
+        "suggested_channel_en": "A profession-by-pain interview long tail, community word of mouth, and the newsletter.",
+        "suggested_pricing_en": "One price at 3-5x the category average with free software; no discount ladder, with the newsletter's new-subscriber offer as the only hook."
+      },
+      "one_line_insight_en": "In a category ruled by $50 commodity boards, ZSA sells at a single $365 price point — no discount tiers, no budget trim — using hundreds of real-user interviews and a year-round newsletter to reframe buying a keyboard as investing in your hands, with the companion configuration software free: content assets do the acquisition, the hardware itself carries all the revenue.",
+      "one_line_insight_zh": "ZSA 在一个被 $50 量产品统治的品类里只卖 $365 的单一价位：不打折、不出低配，用数百篇真实用户访谈和常年月刊把「换一把键盘」重构成「投资自己的双手」，配套配置软件免费——内容资产承担获客，硬件本体承担全部收入。",
+      "acquisition_operations": {
+        "seo_strategy": "数百篇用户访谈构成「职业 × 键盘」长尾内容面，承接健康与工效学意图的搜索。",
+        "content_format": [
+          "User interviews",
+          "Monthly newsletter (The Ergo)",
+          "Documentation and layout guides",
+          "Community reviews"
+        ],
+        "conversion_path": "手腕痛或社区推荐进入 → 读同职业者的访谈建立「这是给我这种人用的」认同 → 订阅月刊拿折扣 → 下单 $365 → 接受他人询问时推荐。",
+        "primary_channel": "Owned content assets (a user-interview library and a monthly newsletter) plus keyboard-community word of mouth",
+        "seo_strategy_en": "Hundreds of user interviews form a profession-by-keyboard long-tail surface catching health and ergonomics search intent.",
+        "social_strategy": "以访谈与月刊为中心的编辑部式运营，而非创始人个人品牌驱动。",
+        "operation_tactics": [
+          "用户访谈库作为常设获客资产",
+          "单一价位拒绝折扣阶梯以保卫品牌",
+          "配套软件免费以消除高价硬件的使用门槛"
+        ],
+        "affiliate_strategy": "月刊以新订阅折扣做转化钩子；无公开的重度联盟体系。",
+        "community_strategy": "把客户变成内容：每篇访谈同时是社会证明、SEO 资产和社区归属感的来源。",
+        "conversion_path_en": "Arrive via wrist pain or a community mention -> read interviews with people in your profession and conclude this is for someone like me -> subscribe to the newsletter for the discount -> buy at $365 -> recommend when asked.",
+        "publishing_cadence": "Monthly newsletter plus a steady interview stream",
+        "secondary_channels": [
+          "YouTube reviews",
+          "Programmer communities",
+          "The Ergo newsletter",
+          "Search around RSI and split keyboards"
+        ],
+        "social_strategy_en": "Editorial-desk operations centered on interviews and the newsletter rather than founder personal branding.",
+        "retention_mechanism": "配置文件与肌肉记忆沉淀在布局里；免费配置软件持续更新维持关系——买断制硬件里少见的持续触点。",
+        "first_traffic_source": "机械键盘与人体工学社区对 ErgoDox 开源设计量产版的口碑",
+        "free_to_paid_trigger": "免费内容（访谈、指南、配置软件）解决认知与信任；购买由身体疼痛或预算周期触发，折扣钩子只是临门一脚。",
+        "operation_tactics_en": [
+          "Run a user-interview library as a standing acquisition asset",
+          "Hold one price with no discount ladder to defend the brand",
+          "Give the companion software away to remove the premium hardware's usability barrier"
+        ],
+        "affiliate_strategy_en": "The newsletter converts with a new-subscriber discount hook; no public heavyweight affiliate machine.",
+        "community_strategy_en": "Turn customers into content: every interview is social proof, an SEO asset, and a source of community belonging at once.",
+        "retention_mechanism_en": "Layouts and muscle memory accumulate in the configuration, and the free configurator's ongoing updates keep the relationship alive — a rare standing touchpoint for one-time hardware.",
+        "first_traffic_source_en": "Word of mouth in mechanical-keyboard and ergonomics communities around the productionized ErgoDox open design",
+        "free_to_paid_trigger_en": "Free content (interviews, guides, the configurator) handles education and trust; purchase is triggered by physical pain or budget cycles, with the discount as the final nudge.",
         "founder_brand_dependency": false
       },
       "replication_difficulty": "High"
@@ -24389,8 +25838,9 @@
         {
           "id": "src-cand_github_1223170290-2",
           "url": "https://open-design.ai/pricing/",
+          "notes": "Re-checked 2026-12-08: tiers renamed Go/Go Plus/Go Pro/Go Max, free and per-seat tiers removed (see observation log).",
           "title": "open-design Official Landing Page",
-          "collected_at": "2026-08-07T00:00:00.000Z",
+          "collected_at": "2026-12-08T00:00:00.000Z",
           "evidence_level": "C"
         }
       ],
@@ -24400,93 +25850,70 @@
       "created_at": "2026-08-07T11:09:35.976Z",
       "summary_en": "Open Design is an open-source, local-first AI design workspace that integrates with coding agents like Claude Code, Codex, and Cursor, bundling design systems, templates, and skills into a workflow. It offers a free desktop app with BYOK, and monetizes via subscription plans (Plus, Pro, Max, Team) that add hosted models, more concurrent tasks, model credits, and premium support. The product emphasizes open, local, and agent-native, with 84.1K+ GitHub stars and 389 contributors.",
       "summary_zh": "Open Design 是一个开源、本地优先的 AI 设计工作区，支持多种编码代理（如 Claude Code、Codex、Cursor），将设计系统、模板和技能整合到工作流中。它提供免费桌面应用和 BYOK 模式，并通过订阅计划（Plus、Pro、Max、Team）提供托管模型、更多并发任务、模型积分和高级支持。该产品强调开放、本地和代理原生，拥有 84.1K+ GitHub 星标和 389 位贡献者。",
-      "updated_at": "2026-10-14T05:44:03.260Z",
+      "updated_at": "2026-12-08T00:00:00.000Z",
       "launch_year": 0,
+      "publication": {
+        "key": "5f35e34e6ad2d24b107fe5242befad3d2e650dc6faffb744dd5fb2c8469ac3e4",
+        "publish_at": "2026-12-08T11:26:05.979Z",
+        "approved_at": "2026-12-08T11:26:05.978Z",
+        "content_hash": "3aef25d66bc71cf4bab9e64fca35a3c78fc4cb6292d39c0b426da549a9d13e22"
+      },
+      "reviewed_at": "2026-12-08T11:26:05.978Z",
+      "reviewed_by": "session-review-2026-12-08",
       "website_url": "https://open-design.ai/",
       "founder_name": "",
       "founder_type": "small team",
+      "last_updated": "2026-12-08T00:00:00.000Z",
       "product_name": "open-design",
       "product_type": "SaaS",
       "revenue_model": {
-        "free_plan": true,
+        "free_plan": false,
         "paid_trigger": "免费版限制为 1 个并发任务，仅支持 BYOK 和社区支持；付费版解锁更多并发任务、托管模型、模型积分和高级支持。",
         "revenue_type": "unknown",
         "pricing_tiers": [
           {
-            "name": "Free",
-            "price": "$0",
+            "name": "Go",
+            "price": "$10",
             "features": [
-              "1 concurrent task",
-              "BYOK provider keys",
-              "Community support",
-              "Independent projects, solo delivery"
+              "$8 first month (20% off)",
+              "Light tasks, a low-cost start"
             ],
             "interval": "month"
           },
           {
-            "name": "Creator",
-            "price": "$16",
+            "name": "Go Plus",
+            "price": "$20",
             "features": [
-              "1st month 20% off, then $20/mo",
-              "2 concurrent tasks",
-              "$20 model credits / mo",
-              "BYOK provider keys",
-              "Zero-config professional design agent",
-              "162+ Skills workflows"
+              "$16 first month (20% off)",
+              "Everyday creation, steady delivery"
             ],
             "interval": "month"
           },
           {
-            "name": "Pro",
-            "price": "$70",
+            "name": "Go Pro",
+            "price": "$100",
             "features": [
-              "1st month 30% off, then $100/mo",
-              "5 concurrent tasks",
-              "$120 model credits / mo",
-              "Limited +20% bonus",
-              "BYOK provider keys",
-              "Zero-config professional design agent"
+              "$80 first month (20% off)",
+              "Higher monthly model credits"
             ],
             "interval": "month"
           },
           {
-            "name": "Max",
-            "price": "$120",
+            "name": "Go Max",
+            "price": "$200",
             "features": [
-              "1st month 40% off, then $200/mo",
-              "10 concurrent tasks",
-              "$300 model credits / mo",
-              "Limited +50% bonus",
-              "BYOK provider keys",
-              "Zero-config professional design agent"
-            ],
-            "interval": "month"
-          },
-          {
-            "name": "Team",
-            "price": "$72",
-            "features": [
-              "Per-seat collaboration",
-              "First year only $72/seat/mo, then $120/seat/mo",
-              "Minimum 3 seats",
-              "Share and manage projects, design systems, and plugins as a team",
-              "Everyone can view and comment; only the project creator can edit",
-              "Role-based access: Owner / Admin / Member"
+              "$160 first month (20% off)",
+              "Top monthly model credits"
             ],
             "interval": "month"
           },
           {
             "name": "Enterprise",
-            "price": "Custom",
+            "price": "Contact sales",
             "features": [
-              "Everything in Max",
-              "Shared team design system and brand source of truth",
-              "A design system that learns with your team",
-              "Real-time collaboration",
-              "Multi-user project and artifact editing",
-              "Team project and artifact library"
+              "Custom terms"
             ],
-            "interval": "month"
+            "interval": "custom"
           }
         ],
         "revenue_range": "unknown",
@@ -24501,6 +25928,7 @@
         ],
         "gross_margin_estimate": ""
       },
+      "reviewed_hash": "3aef25d66bc71cf4bab9e64fca35a3c78fc4cb6292d39c0b426da549a9d13e22",
       "evidence_level": "C",
       "search_profile": {
         "llms_txt": true,
@@ -24550,40 +25978,15 @@
       "display_locales": {
         "en": {},
         "zh": {
-          "revenue_model.pricing_tiers.0.features.0": "1 个并发任务",
-          "revenue_model.pricing_tiers.0.features.1": "自带模型服务商密钥",
-          "revenue_model.pricing_tiers.0.features.2": "社区支持",
-          "revenue_model.pricing_tiers.0.features.3": "独立项目与单人交付",
-          "revenue_model.pricing_tiers.1.features.0": "首月优惠 20%，之后每月 20 美元",
-          "revenue_model.pricing_tiers.1.features.1": "2 个并发任务",
-          "revenue_model.pricing_tiers.1.features.2": "每月 20 美元模型额度",
-          "revenue_model.pricing_tiers.1.features.3": "自带模型服务商密钥",
-          "revenue_model.pricing_tiers.1.features.4": "零配置专业设计智能体",
-          "revenue_model.pricing_tiers.1.features.5": "162 多种 Skills 工作流",
-          "revenue_model.pricing_tiers.2.features.0": "首月优惠 30%，之后每月 100 美元",
-          "revenue_model.pricing_tiers.2.features.1": "5 个并发任务",
-          "revenue_model.pricing_tiers.2.features.2": "每月 120 美元模型额度",
-          "revenue_model.pricing_tiers.2.features.3": "限时额外赠送 20%",
-          "revenue_model.pricing_tiers.2.features.4": "自带模型服务商密钥",
-          "revenue_model.pricing_tiers.2.features.5": "零配置专业设计智能体",
-          "revenue_model.pricing_tiers.3.features.0": "首月优惠 40%，之后每月 200 美元",
-          "revenue_model.pricing_tiers.3.features.1": "10 个并发任务",
-          "revenue_model.pricing_tiers.3.features.2": "每月 300 美元模型额度",
-          "revenue_model.pricing_tiers.3.features.3": "限时额外赠送 50%",
-          "revenue_model.pricing_tiers.3.features.4": "自带模型服务商密钥",
-          "revenue_model.pricing_tiers.3.features.5": "零配置专业设计智能体",
-          "revenue_model.pricing_tiers.4.features.0": "按席位协作",
-          "revenue_model.pricing_tiers.4.features.1": "仅首年每席位每月 72 美元，之后每席位每月 120 美元",
-          "revenue_model.pricing_tiers.4.features.2": "至少 3 个席位",
-          "revenue_model.pricing_tiers.4.features.3": "团队共享和管理项目、设计系统及插件",
-          "revenue_model.pricing_tiers.4.features.4": "所有人均可查看和评论；仅项目创建者可以编辑",
-          "revenue_model.pricing_tiers.4.features.5": "基于角色的访问权限：所有者、管理员、成员",
-          "revenue_model.pricing_tiers.5.features.0": "包含 Max 版全部功能",
-          "revenue_model.pricing_tiers.5.features.1": "团队共享设计系统及统一品牌资料",
-          "revenue_model.pricing_tiers.5.features.2": "随团队共同学习的设计系统",
-          "revenue_model.pricing_tiers.5.features.3": "实时协作",
-          "revenue_model.pricing_tiers.5.features.4": "多用户项目及产物编辑",
-          "revenue_model.pricing_tiers.5.features.5": "团队项目及产物库",
+          "revenue_model.pricing_tiers.0.features.0": "首月 $8（八折）",
+          "revenue_model.pricing_tiers.0.features.1": "轻量任务的低成本起步",
+          "revenue_model.pricing_tiers.1.features.0": "首月 $16（八折）",
+          "revenue_model.pricing_tiers.1.features.1": "日常创作与稳定交付",
+          "revenue_model.pricing_tiers.2.features.0": "首月 $80（八折）",
+          "revenue_model.pricing_tiers.2.features.1": "更高月度模型额度",
+          "revenue_model.pricing_tiers.3.features.0": "首月 $160（八折）",
+          "revenue_model.pricing_tiers.3.features.1": "最高月度模型额度",
+          "revenue_model.pricing_tiers.4.features.0": "定制条款",
           "sources.src-cand_github_1223170290-1.title": "open-design 官方落地页",
           "sources.src-cand_github_1223170290-2.title": "open-design 官方落地页"
         }
@@ -24726,6 +26129,7 @@
         ],
         "observed_at": "2026-10-26T05:43:13.103Z"
       },
+      "last_checked_at": "2026-12-08T00:00:00.000Z",
       "market_analysis": {
         "market_risk": "面临来自 Claude Design、Figma、Lovable、Bolt、v0、Framer 等成熟产品的竞争，以及用户对本地安装和 BYOK 的接受度。",
         "alternatives": [
@@ -24748,6 +26152,15 @@
         "localization_opportunity": "",
         "localization_opportunity_en": ""
       },
+      "observation_log": [
+        {
+          "en": "Pricing restructure observed first-hand: the former Free/Creator $20/Pro $100/Max $200/per-seat Team layout is replaced by Go $10 / Go Plus $20 / Go Pro $100 / Go Max $200 / Enterprise, each with 20% off the first month; the free tier and per-seat Team tier are gone (no $0 tier, no per-seat entries on the page), with separate annual discounts. Price bands held while the entry moved from free to a first-month discount.",
+          "zh": "定价页改版实测：原 Free/Creator $20/Pro $100/Max $200/Team（按席）结构整体替换为 Go $10 / Go Plus $20 / Go Pro $100 / Go Max $200 / Enterprise，全档首月八折；免费档与 Team 按席档均已下架（页面无 $0 档、无 per-seat 条目），年付另有折扣。核心价位带保持，入口从免费改为首月折扣。",
+          "date": "2026-12-08",
+          "kind": "observed",
+          "source_url": "https://open-design.ai/pricing/"
+        }
+      ],
       "product_breakdown": {
         "core_job": "将编码代理转化为设计引擎，让用户通过描述意图来生成网站、幻灯片、原型、仪表盘、图片和 HTML 视频，并保持品牌一致性。",
         "data_moat": "用户的设计系统、偏好和记忆数据积累在本地，形成个性化优势，但并非网络效应。",
